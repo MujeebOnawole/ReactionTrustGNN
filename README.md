@@ -1,7 +1,7 @@
 # ReactionTrustGNN
 
 Datasets and model-building code for **AI-Guided Catalytic Reaction Selection Beyond Prediction
-Accuracy** (Sulaiman, Onawole and Taye, manuscript in preparation).
+Accuracy** .
 
 ## Question
 
@@ -130,21 +130,8 @@ are mapped to the metal or oxide identity where needed, so supports and metal lo
 represented. For example, 5% and 10% Pd/C have the same graph. Some catalysts and ligands without a
 verified structure are left unmapped.
 
-## Acknowledgements
 
-This work was supported by computational resources provided by the University of Queensland Research
-Computing Centre through the Bunya high-performance computing cluster.
 
-## References
-
-King-Smith, E., Berritt, S., Bernier, L., Hou, X., Klug-McLeod, J. L., Mustakis, J., Sach, N. W.,
-Tucker, J. W., Yang, Q., Howard, R. M. and Lee, A. A. (2024). Probing the chemical 'reactome' with
-high-throughput experimentation data. *Nature Chemistry*, 16, 633-643.
-https://doi.org/10.1038/s41557-023-01393-w
-
-Kwon, Y., Jung, Y., Choi, Y.-S. and Kang, S. (2025). Interpretation of chemical reaction yields with
-graph neural additive network. *Machine Learning: Science and Technology*, 6, 025054.
-https://doi.org/10.1088/2632-2153/addfaa
 
 ## Citation
 
@@ -152,4 +139,4 @@ A citation and archive DOI will be added when the paper is released.
 
 ## Licence
 
-Code is released under the MIT licence (see `LICENSE`). The HiTEA files keep their own MIT licence.
+Code is released under the MIT licence (see `LICENSE`). 
