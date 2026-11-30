@@ -1,0 +1,67 @@
+{
+  "agreement_threshold": 0.7,
+  "available": true,
+  "calibration_prefix": "calibration",
+  "grid": [
+    {
+      "eligible": true,
+      "hit_rate_5pp": 1.0,
+      "n": 23,
+      "std_threshold_pp": 0.5
+    },
+    {
+      "eligible": true,
+      "hit_rate_5pp": 0.9753086419753086,
+      "n": 162,
+      "std_threshold_pp": 1.0
+    },
+    {
+      "eligible": true,
+      "hit_rate_5pp": 0.9779951100244498,
+      "n": 409,
+      "std_threshold_pp": 1.5
+    },
+    {
+      "eligible": true,
+      "hit_rate_5pp": 0.9714285714285714,
+      "n": 525,
+      "std_threshold_pp": 2.0
+    },
+    {
+      "eligible": true,
+      "hit_rate_5pp": 0.9341894060995185,
+      "n": 623,
+      "std_threshold_pp": 3.0
+    },
+    {
+      "eligible": false,
+      "hit_rate_5pp": 0.8714285714285714,
+      "n": 700,
+      "std_threshold_pp": 4.0
+    },
+    {
+      "eligible": false,
+      "hit_rate_5pp": 0.8442622950819673,
+      "n": 732,
+      "std_threshold_pp": 5.0
+    },
+    {
+      "eligible": false,
+      "hit_rate_5pp": 0.7775061124694377,
+      "n": 818,
+      "std_threshold_pp": 7.5
+    },
+    {
+      "eligible": false,
+      "hit_rate_5pp": 0.7307692307692307,
+      "n": 884,
+      "std_threshold_pp": 10.0
+    }
+  ],
+  "minimum_selected": 20,
+  "note": "Empirical calibration only; no guarantee under distribution shift.",
+  "prediction_sha256": "a2a38c62d68afbe521fbb3337bcced8e4f8b24633b07db38e4916459707ae949",
+  "sign_epsilon_pp": 1e-06,
+  "std_threshold_pp": 3.0,
+  "target_hit_rate_5pp": 0.9
+}

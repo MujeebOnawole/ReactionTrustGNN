@@ -1,0 +1,18 @@
+{
+  "calibration_test_outcomes_used": false,
+  "candidate_count": 12,
+  "selection_metric": "validation_mae",
+  "tuning_seed": 39173,
+  "winner": {
+    "best_iteration": 212,
+    "candidate": 11,
+    "elapsed_seconds": 4.812686822377145,
+    "parameters": {
+      "depth": 8,
+      "l2_leaf_reg": 10.0,
+      "learning_rate": 0.1
+    },
+    "seed": 39173,
+    "validation_mae": 13.345692630043938
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "hidden_dim": 128,
+  "num_conv_layers": 3,
+  "dropout": 0.10426311693797155,
+  "learning_rate": 0.0034192652395906406,
+  "weight_decay": 0.00021242747749888156,
+  "batch_size": 32
+}
