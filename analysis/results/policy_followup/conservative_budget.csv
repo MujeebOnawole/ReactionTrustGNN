@@ -1,0 +1,25 @@
+evaluation,model,criterion,cutoff,libraries,hits_per_library,budget_used_pct,selected,productive_precision_pct
+1,GNN,error,2.0,51,0.0,65.49019607843137,167,0.0
+1,GNN,productive,,51,0.0,0.0,0,
+1,CatBoost molecular,error,,51,0.0,0.0,0,
+1,CatBoost molecular,productive,,51,0.0,0.0,0,
+1,CatBoost metadata,error,,51,0.0,0.0,0,
+1,CatBoost metadata,productive,,51,0.0,0.0,0,
+2,GNN,error,3.0,55,0.03636363636363636,71.27272727272727,196,1.0204081632653061
+2,GNN,productive,,55,0.0,0.0,0,
+2,CatBoost molecular,error,,55,0.0,0.0,0,
+2,CatBoost molecular,productive,,55,0.0,0.0,0,
+2,CatBoost metadata,error,,55,0.0,0.0,0,
+2,CatBoost metadata,productive,,55,0.0,0.0,0,
+3,GNN,error,1.0,55,0.0,52.0,143,0.0
+3,GNN,productive,,55,0.0,0.0,0,
+3,CatBoost molecular,error,0.5,55,0.0,32.0,88,0.0
+3,CatBoost molecular,productive,,55,0.0,0.0,0,
+3,CatBoost metadata,error,,55,0.0,0.0,0,
+3,CatBoost metadata,productive,,55,0.0,0.0,0,
+4,GNN,error,3.0,50,0.02,76.4,191,0.5235602094240838
+4,GNN,productive,,50,0.0,0.0,0,
+4,CatBoost molecular,error,,50,0.0,0.0,0,
+4,CatBoost molecular,productive,,50,0.0,0.0,0,
+4,CatBoost metadata,error,,50,0.0,0.0,0,
+4,CatBoost metadata,productive,,50,0.0,0.0,0,

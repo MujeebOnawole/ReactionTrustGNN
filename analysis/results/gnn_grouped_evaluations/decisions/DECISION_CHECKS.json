@@ -1,0 +1,7 @@
+{
+  "random_maximum_matches_enumeration": true,
+  "permutations_preserve_sum_and_absence": true,
+  "strict_gates_do_not_backfill": true,
+  "rankings_independent_of_test_labels": true,
+  "scope": "Small functional checks and deterministic held-out deprioritization summaries; not a prospective risk guarantee."
+}

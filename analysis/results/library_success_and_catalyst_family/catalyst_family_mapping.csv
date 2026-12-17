@@ -1,0 +1,111 @@
+reaction_class,cat,family
+buchwald,[Ni](Br)Br.P(c1ccccc1)(c1ccccc1)c1ccccc1.P(c1ccccc1)(c1ccccc1)c1ccccc1,Ni
+buchwald,C(COC)OC.[Ni](Cl)Cl,Ni
+buchwald,Cl[Ni]Cl.C1(P(C2CCCCC2)C2CCCCC2)CCCCC1.C1(P(C2CCCCC2)C2CCCCC2)CCCCC1,Ni
+buchwald,c1(c(c(ccc1OC)OC)P(C1CCCCC1)C1CCCCC1)c1c(cc(cc1C(C)C)C(C)C)C(C)C.c1(ccccc1c1ccccc1N)[Pd+].[O-]S(C)(=O)=O,Pd
+buchwald,C(O[Pd]OC(C)=O)(C)=O,Pd
+buchwald,3G OMs tBuBrettPhos,Pd
+buchwald,c1c(c(ccc1)[Pd+])c1ccccc1N.[O-]S(C)(=O)=O.c1c(c(c(cc1C(C)C)C(C)C)c1c(ccc(c1P(C(C)(C)C)C(C)(C)C)OC)OC)C(C)C,Pd
+buchwald,Xantphos Pd G4,Pd
+buchwald,3G OMs RockPhos,Pd
+buchwald,3G OMs RuPhos,Pd
+buchwald,[Pd].C(P(C(C)(C)C)C(C)(C)C)(C)(C)C.C(P(C(C)(C)C)C(C)(C)C)(C)(C)C,Pd
+buchwald,3G OMs XanthPhos,Pd
+buchwald,RuPhos Pd G4,Pd
+buchwald,C1(C(CCC1)[Pd]Cl)CN(C)C.P(C1[C@H]2C[C@@H](C1)CC2)C1[C@@H]2C[C@H](C1)CC2.C1CCCC1.[Fe],Pd
+buchwald,C1(C)(C)c2c(c(P(c3ccccc3)c3ccccc3)ccc2)Oc2c1cccc2P(c1ccccc1)c1ccccc1.c1ccc(c(c1)[Pd+])c1ccccc1NC.[O-]S(C)(=O)=O,Pd
+buchwald,c1(cc(cc(c1c1c(ccc(c1P(C1CCCCC1)C1CCCCC1)OC)OC)C(C)C)C(C)C)C(C)C.c1(c(cccc1)[Pd]Cl)CCN,Pd
+buchwald,c1cccc(c1CCN)[Pd]Cl.C(C)(C)(P(C(C)(C)C)c1ccccc1c1c(cc(cc1C(C)C)C(C)C)C(C)C)C,Pd
+buchwald,2G XPhos,Pd
+buchwald,SPhos Palladacycle,Pd
+buchwald,c12c([Pd-](N(CC1)C)[P+](c1c(c3c(cc(cc3C(C)C)C(C)C)C(C)C)cccc1)(C1CCCCC1)C1CCCCC1)cccc2,Pd
+buchwald,C1(C(C(C(C1c1ccccc1)c1ccccc1)c1ccccc1)c1ccccc1)c1ccccc1.P(C(C)(C)C)(C(C)(C)C)C1CCCC1.C1(C(C(C(C1c1ccccc1)c1ccccc1)c1ccccc1)c1ccccc1)c1ccccc1.P(C(C)(C)C)(C(C)(C)C)C1CCCC1.[Fe].[Fe].[Pd],Pd
+hetero_hydrogenation,RaNi 4100,Ni
+hetero_hydrogenation,RaNi 4200,Ni
+hetero_hydrogenation,[Ni],Ni
+hetero_hydrogenation,10% Pd/C (wet),Pd
+hetero_hydrogenation,[Pd](O)O,Pd
+hetero_hydrogenation,10%% Pd/C (dry),Pd
+hetero_hydrogenation,5% Pd/C,Pd
+hetero_hydrogenation,10% Pd/C E101,Pd
+hetero_hydrogenation,10% Pd/C,Pd
+hetero_hydrogenation,5% Pt/C,Pt
+hetero_hydrogenation,PtO2,Pt
+hetero_hydrogenation,10% Pt/C,Pt
+hetero_hydrogenation,5% Rh/C,Rh
+hetero_hydrogenation,5% Ru/C,Ru
+hetero_hydrogenation,[Zn],Zn
+homo_hydrogenation,C1CC=CCCC=C1.C1CC=CCCC=C1.Cl[Ir].Cl[Ir],Ir
+homo_hydrogenation,Ir-93,Ir
+homo_hydrogenation,Ir[COD(Cl)]2,Ir
+homo_hydrogenation,"(R,R)-[COD]Ir[cy2PThrePHOX]",Ir
+homo_hydrogenation,N1=C(O[C@@H]([C@H]1C(OP(=O)(C1CCCCC1)C1CCCCC1)(Cc1ccccc1)Cc1ccccc1)C)c1ccccc1.[B-](c1cc(C(F)(F)F)cc(C(F)(F)F)c1)(c1cc(C(F)(F)F)cc(C(F)(F)F)c1)(c1cc(C(F)(F)F)cc(C(F)(F)F)c1)c1cc(C(F)(F)F)cc(C(F)(F)F)c1.C1=CCCC=CCC1.[Ir+],Ir
+homo_hydrogenation,C(C(=C\C(C(C)(C)C)=O)/O[Mn](O/C(C(C)(C)C)=C\C(C(C)(C)C)=O)O/C(C(C)(C)C)=C\C(C(C)(C)C)=O)(C)(C)C,Mn
+homo_hydrogenation,[Rh(cod)2]BF4,Rh
+homo_hydrogenation,"(R,R,S,S)-DUANPHOS-Rh",Rh
+homo_hydrogenation,C(S(=O)(=O)[O-])(F)(F)F.[Rh+].C1CC=CCCC=C1.C1CC=CCCC=C1,Rh
+homo_hydrogenation,[B-](F)(F)(F)F.[Rh+].C1=CCCC=CCC1.C1=CCCC=CCC1,Rh
+homo_hydrogenation,Rh2(4S-MPPIM)4,Rh
+homo_hydrogenation,Rh2(S-PTAD)4,Rh
+homo_hydrogenation,"(S,S,R,R)-TANGPHOS-Rh",Rh
+homo_hydrogenation,Rh2(R-DOSP)4,Rh
+homo_hydrogenation,(R)-TCFP-Rh,Rh
+homo_hydrogenation,Rh2(S-PTTL)4 2EtOAc,Rh
+homo_hydrogenation,"(R,R)-Et-DUPHOS-Rh",Rh
+homo_hydrogenation,Rh2(5S-MEPY)4,Rh
+homo_hydrogenation,Rh2(S-PTPA)4 EtOAc,Rh
+homo_hydrogenation,(S)-BINAPINE-Rh,Rh
+homo_hydrogenation,[Rh](N1C(N(C[C@H]1C(=O)OC)C(CCc1ccccc1)=O)=O)N1C(N(C[C@H]1C(=O)OC)C(=O)CCc1ccccc1)=O.C1(N(C[C@H](N1[Rh]N1C(N(C[C@H]1C(=O)OC)C(=O)CCc1ccccc1)=O)C(=O)OC)C(=O)CCc1ccccc1)=O.CC#N.CC#N,Rh
+homo_hydrogenation,P(c1c2CCc3cc(P(c4cc(cc(c4)C)C)c4cc(cc(c4)C)C)c(cc3)CCc(c1)cc2)(c1cc(cc(c1)C)C)c1cc(cc(c1)C)C.[B-](F)(F)(F)F.C1=CCCC=CCC1.[Rh+],Rh
+homo_hydrogenation,[Rh]([Rh](N1[C@H](C(OC)=O)CCC1=O)N1[C@H](C(OC)=O)CCC1=O)(N1[C@H](C(OC)=O)CCC1=O)N1[C@H](C(OC)=O)CCC1=O,Rh
+homo_hydrogenation,P1([C@H](CC[C@@H]1C)C)c1sc2ccccc2c1P1[C@H](CC[C@@H]1C)C.[B-](F)(F)(F)F.C1CC=CCCC=C1.[Rh+],Rh
+homo_hydrogenation,C([C@H]1NC(OC1)=O)(OC)=O.C([C@H]1NC(OC1)=O)(OC)=O.C([C@H]1NC(OC1)=O)(OC)=O.C([C@H]1NC(OC1)=O)(OC)=O.[Rh][Rh],Rh
+homo_hydrogenation,"(R)-RUCY\""-XylBINAP-Ru",Ru
+homo_hydrogenation,C(C[Ru]CC(C)=C)(C)=C.C1CC=CCCC=C1,Ru
+homo_hydrogenation,RuCl2[(S)-xylbinap][(S)-daipen],Ru
+homo_hydrogenation,RuCl2[(R)-xylbinap][(R)-daipen,Ru
+homo_hydrogenation,"RuCl2[(R)-dm-segphos®][(R,R)-dpen]",Ru
+homo_hydrogenation,"RuCl2[(S)-xylbinap][(S,S)-dpen]",Ru
+homo_hydrogenation,[RuCl2(PPh3)3],Ru
+homo_hydrogenation,(R)-C3-TUNEPHOS-Ru,Ru
+homo_hydrogenation,[RuCl(p-cymene)((R)-segphos)]Cl,Ru
+homo_hydrogenation,"RuCl2[(R)-xylbinap][(R,R)-dpen]-Ru",Ru
+homo_hydrogenation,[Ru]1(Cl)(Cl)CC=CCCC=CCCC=CC1,Ru
+homo_hydrogenation,"(S)-RUCY\""-XylBINAP",Ru
+homo_hydrogenation,[NH2Me2][{RuCl((R)-dm-segphos)}2(µ-Cl)3],Ru
+homo_hydrogenation,[NH2Me2][{RuCl((R)-segphos)}2(µ-Cl)3],Ru
+homo_hydrogenation,c1(ccc(cc1)C)C(C)C.c1(ccc(cc1)C)C(C)C.[Ru](Cl)Cl.[Ru](Cl)Cl,Ru
+homo_hydrogenation,"RuCl(p-cymene)[(S,S)-Ts-DPEN]",Ru
+homo_hydrogenation,(R)-Nauds Catalys -Ru,Ru
+homo_hydrogenation,RuBINAP-Cl2,Ru
+homo_hydrogenation,c1(c2c(P(c3cc(cc(c3)C)C)c3cc(cc(c3)C)C)cc(nc2OC)OC)c(P(c2cc(cc(c2)C)C)c2c(cc(cc2)C)C)cc(nc1OC)OC.[Ru](Cl)Cl.c1([C@H]([C@@H](c2ccccc2)N)N)ccccc1,Ru
+homo_hydrogenation,c1(c2c(P(c3ccccc3)c3ccccc3)ccc3c2cccc3)c(P(c2ccccc2)c2ccccc2)ccc2c1cccc2.[Ru](Cl)Cl,Ru
+homo_hydrogenation,c1(c2c(P(c3cc(cc(c3)C)C)c3cc(cc(c3)C)C)ccc3c2cccc3)c(P(c2cc(cc(c2)C)C)c2cc(cc(c2)C)C)ccc2c1cccc2.C([C@H](N)C(C)C)(c1ccc(cc1)OC)(c1ccc(cc1)OC)N.[Ru](Cl)Cl,Ru
+homo_hydrogenation,C1(CCC(CC1)C)C(C)C.C1CCCC1.[Ru+].[P-](F)(F)(F)(F)(F)F,Ru
+homo_hydrogenation,c1(c2c(P(c3ccccc3)c3ccccc3)cc(nc2OC)OC)c(P(c2ccccc2)c2ccccc2)cc(nc1OC)OC.[Ru](Cl)Cl.c1([C@H]([C@@H](c2ccccc2)N)N)ccccc1,Ru
+homo_hydrogenation,N(S(c1ccc(cc1)C)(=O)=O)([C@@H]([C@@H](c1ccccc1)NCCCc1ccccc1)c1ccccc1)[Ru]Cl,Ru
+homo_hydrogenation,C1(C(P(c2ccccc2)c2ccccc2)CCC1)C1=N[C@@H](CO1)C(C)C.P(c1ccccc1)(c1ccccc1)c1ccccc1.[Ru](Cl)Cl.C1CCCC1.[Fe],Ru
+homo_hydrogenation,c1ccccc1[C@@H]([C@@H](N)c1ccccc1)N(S(=O)(c1ccc(cc1)C)=O)[Ru]Cl.c1c(ccc(c1)C)C(C)C,Ru
+homo_hydrogenation,c1(c2c(P(c3cc(cc(c3)C)C)c3cc(cc(c3)C)C)ccc3c2cccc3)c(P(c2cc(cc(c2)C)C)c2cc(cc(c2)C)C)ccc2c1cccc2.C(c1c(cc(cc1)OC)[Ru]Cl)([C@H](N)C(C)C)(c1ccc(cc1)OC)N,Ru
+homo_hydrogenation,[Ru-]12[Cl+][Ru-]([Cl+]1)[Cl+]2.N(C)C.Cl.[Cl-].c1(c2c(P(c3cc(cc(c3)C)C)c3cc(cc(c3)C)C)ccc3c2OCO3)c(P(c2cc(cc(c2)C)C)c2cc(cc(c2)C)C)ccc2c1OCO2.c1(c2c(P(c3cc(cc(c3)C)C)c3cc(cc(c3)C)C)ccc3c2OCO3)c(P(c2cc(cc(c2)C)C)c2cc(cc(c2)C)C)ccc2c1OCO2,Ru
+homo_hydrogenation,c1(c2c(P(c3cc(cc(c3)C)C)c3cc(cc(c3)C)C)ccc3c2cccc3)c(P(c2cc(cc(c2)C)C)c2cc(cc(c2)C)C)ccc2c1cccc2.[Ru](Cl)Cl.c1([C@@H]([C@H](c2ccccc2)N)N)ccccc1,Ru
+homo_hydrogenation,c1(c2c(P(c3cc(cc(c3)C)C)c3cc(cc(c3)C)C)ccc3c2cccc3)c(P(c2cc(cc(c2)C)C)c2cc(cc(c2)C)C)ccc2c1cccc2.[Ru](Cl)Cl.c1([C@H]([C@@H](c2ccccc2)N)N)ccccc1,Ru
+homo_hydrogenation,C(C)(=O)O[Ru]=O.[Ru](OC(C)=O)(OC(C)=O)OC(C)=O.[Ru](OC(C)=O)(OC(C)=O)OC(C)=O,Ru
+homo_hydrogenation,Ru-721,Ru
+homo_hydrogenation,C1-358,Unresolved
+homo_hydrogenation,Methyl-Butiphane SK-P005-2a,Unresolved
+homo_hydrogenation,C1-300,Unresolved
+homo_hydrogenation,C1-301,Unresolved
+homo_hydrogenation,C1-351,Unresolved
+homo_hydrogenation,C1-311,Unresolved
+homo_hydrogenation,C1-350,Unresolved
+homo_hydrogenation,C1-308,Unresolved
+homo_hydrogenation,C1-310,Unresolved
+homo_hydrogenation,C1-318,Unresolved
+homo_hydrogenation,C1-361,Unresolved
+homo_hydrogenation,C1-360,Unresolved
+homo_hydrogenation,C1-304,Unresolved
+homo_hydrogenation,C1-314,Unresolved
+homo_hydrogenation,C1-368,Unresolved
+ullmann,[Cu]I,Cu
+ullmann,c12c3c(ccc1cccn2)cccn3.[Cu](Cl)Cl,Cu

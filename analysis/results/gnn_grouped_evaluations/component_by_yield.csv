@@ -1,0 +1,361 @@
+evaluation,variant,reaction_class,component,yield_stratum,n_present,mean_contribution_pp,mean_pairwise_agreement
+1,five_members,all,Catalyst/ligand,zero,463,-4.287900154494538,0.909719222462203
+1,five_members,all,Catalyst/ligand,above_zero_below_50,219,-0.48459913270020666,0.7689497716894977
+1,five_members,all,Catalyst/ligand,at_least_50,115,15.67913829142511,0.5513043478260871
+1,five_members,all,Reactant 1,zero,633,-7.4489134628778855,0.9260663507109004
+1,five_members,all,Reactant 1,above_zero_below_50,251,-0.6939394085701421,0.8677290836653387
+1,five_members,all,Reactant 1,at_least_50,126,23.24216804718747,0.8238095238095238
+1,five_members,all,Reactant 2,zero,313,-0.8226469228391167,0.9738019169329074
+1,five_members,all,Reactant 2,above_zero_below_50,101,-0.4732190691005832,0.893069306930693
+1,five_members,all,Reactant 2,at_least_50,48,2.2962834146727498,0.8666666666666667
+1,five_members,all,Reactant 3,zero,0,,
+1,five_members,all,Reactant 3,above_zero_below_50,0,,
+1,five_members,all,Reactant 3,at_least_50,0,,
+1,five_members,all,Reagent 1,zero,454,-1.775235286790307,0.8933920704845816
+1,five_members,all,Reagent 1,above_zero_below_50,167,-1.1845462917880025,0.9233532934131736
+1,five_members,all,Reagent 1,at_least_50,72,7.601673411738334,0.75
+1,five_members,all,Reagent 2,zero,10,-0.497185437195003,0.58
+1,five_members,all,Reagent 2,above_zero_below_50,7,-0.21094517830227105,0.39999999999999997
+1,five_members,all,Reagent 2,at_least_50,0,,
+1,five_members,buchwald,Catalyst/ligand,zero,132,-5.283302324496661,0.9196969696969698
+1,five_members,buchwald,Catalyst/ligand,above_zero_below_50,64,-4.15523212725966,0.840625
+1,five_members,buchwald,Catalyst/ligand,at_least_50,26,-0.5324585943267898,0.723076923076923
+1,five_members,buchwald,Reactant 1,zero,182,-8.766445330059627,0.9560439560439561
+1,five_members,buchwald,Reactant 1,above_zero_below_50,87,0.5045324930792742,0.8505747126436781
+1,five_members,buchwald,Reactant 1,at_least_50,36,24.221339477029527,0.861111111111111
+1,five_members,buchwald,Reactant 2,zero,182,-0.7188709789368319,0.9549450549450549
+1,five_members,buchwald,Reactant 2,above_zero_below_50,87,-0.40821993762019076,0.8758620689655171
+1,five_members,buchwald,Reactant 2,at_least_50,36,3.29301162402456,0.8555555555555556
+1,five_members,buchwald,Reactant 3,zero,0,,
+1,five_members,buchwald,Reactant 3,above_zero_below_50,0,,
+1,five_members,buchwald,Reactant 3,at_least_50,0,,
+1,five_members,buchwald,Reagent 1,zero,180,-1.2410296844100879,0.9777777777777777
+1,five_members,buchwald,Reagent 1,above_zero_below_50,79,-0.4775576585738718,0.9240506329113924
+1,five_members,buchwald,Reagent 1,at_least_50,36,0.787936548019449,0.7611111111111111
+1,five_members,buchwald,Reagent 2,zero,0,,
+1,five_members,buchwald,Reagent 2,above_zero_below_50,0,,
+1,five_members,buchwald,Reagent 2,at_least_50,0,,
+1,five_members,ullmann,Catalyst/ligand,zero,131,-5.369628033019204,0.9923664122137404
+1,five_members,ullmann,Catalyst/ligand,above_zero_below_50,14,-3.9579802554632932,0.8428571428571429
+1,five_members,ullmann,Catalyst/ligand,at_least_50,12,-0.6269563293511359,0.48333333333333334
+1,five_members,ullmann,Reactant 1,zero,131,-8.28409876368428,1.0
+1,five_members,ullmann,Reactant 1,above_zero_below_50,14,3.0287705012730206,1.0
+1,five_members,ullmann,Reactant 1,at_least_50,12,8.983634998401007,0.5
+1,five_members,ullmann,Reactant 2,zero,131,-0.9668241884132832,1.0
+1,five_members,ullmann,Reactant 2,above_zero_below_50,14,-0.8771422433001655,1.0
+1,five_members,ullmann,Reactant 2,at_least_50,12,-0.6939012133826813,0.9
+1,five_members,ullmann,Reactant 3,zero,0,,
+1,five_members,ullmann,Reactant 3,above_zero_below_50,0,,
+1,five_members,ullmann,Reactant 3,at_least_50,0,,
+1,five_members,ullmann,Reagent 1,zero,131,-1.1042637139558793,0.9236641221374046
+1,five_members,ullmann,Reagent 1,above_zero_below_50,14,1.4137371197342872,0.9285714285714286
+1,five_members,ullmann,Reagent 1,at_least_50,12,44.67062882781028,0.9333333333333332
+1,five_members,ullmann,Reagent 2,zero,0,,
+1,five_members,ullmann,Reagent 2,above_zero_below_50,0,,
+1,five_members,ullmann,Reagent 2,at_least_50,0,,
+1,five_members,hetero_hydrogenation,Catalyst/ligand,zero,112,0.6522666401728721,0.7517857142857143
+1,five_members,hetero_hydrogenation,Catalyst/ligand,above_zero_below_50,112,3.652404316562959,0.6660714285714285
+1,five_members,hetero_hydrogenation,Catalyst/ligand,at_least_50,67,27.929329888517067,0.45074626865671635
+1,five_members,hetero_hydrogenation,Reactant 1,zero,112,-8.030779264641128,0.9428571428571428
+1,five_members,hetero_hydrogenation,Reactant 1,above_zero_below_50,112,-3.0359960775622836,0.8660714285714286
+1,five_members,hetero_hydrogenation,Reactant 1,at_least_50,67,24.604137033112906,0.8417910447761194
+1,five_members,hetero_hydrogenation,Reactant 2,zero,0,,
+1,five_members,hetero_hydrogenation,Reactant 2,above_zero_below_50,0,,
+1,five_members,hetero_hydrogenation,Reactant 2,at_least_50,0,,
+1,five_members,hetero_hydrogenation,Reactant 3,zero,0,,
+1,five_members,hetero_hydrogenation,Reactant 3,above_zero_below_50,0,,
+1,five_members,hetero_hydrogenation,Reactant 3,at_least_50,0,,
+1,five_members,hetero_hydrogenation,Reagent 1,zero,62,-2.4991404713642216,0.9741935483870968
+1,five_members,hetero_hydrogenation,Reagent 1,above_zero_below_50,63,-2.7206741366594556,0.9523809523809523
+1,five_members,hetero_hydrogenation,Reagent 1,at_least_50,24,-0.7121990007193139,0.6416666666666667
+1,five_members,hetero_hydrogenation,Reagent 2,zero,0,,
+1,five_members,hetero_hydrogenation,Reagent 2,above_zero_below_50,0,,
+1,five_members,hetero_hydrogenation,Reagent 2,at_least_50,0,,
+1,five_members,homo_hydrogenation,Catalyst/ligand,zero,88,-7.4719824553552,0.9727272727272727
+1,five_members,homo_hydrogenation,Catalyst/ligand,above_zero_below_50,29,-6.684479786044564,0.9724137931034482
+1,five_members,homo_hydrogenation,Catalyst/ligand,at_least_50,10,-4.679679961204529,0.86
+1,five_members,homo_hydrogenation,Reactant 1,zero,208,-5.45675459734809,0.8442307692307692
+1,five_members,homo_hydrogenation,Reactant 1,above_zero_below_50,38,2.0935698742144986,0.863157894736842
+1,five_members,homo_hydrogenation,Reactant 1,at_least_50,11,27.29674105210738,0.9454545454545454
+1,five_members,homo_hydrogenation,Reactant 2,zero,0,,
+1,five_members,homo_hydrogenation,Reactant 2,above_zero_below_50,0,,
+1,five_members,homo_hydrogenation,Reactant 2,at_least_50,0,,
+1,five_members,homo_hydrogenation,Reactant 3,zero,0,,
+1,five_members,homo_hydrogenation,Reactant 3,above_zero_below_50,0,,
+1,five_members,homo_hydrogenation,Reactant 3,at_least_50,0,,
+1,five_members,homo_hydrogenation,Reagent 1,zero,81,-3.493410138965205,0.5950617283950617
+1,five_members,homo_hydrogenation,Reagent 1,above_zero_below_50,11,-0.7710931607268073,0.7454545454545454
+1,five_members,homo_hydrogenation,Reagent 1,at_least_50,0,,
+1,five_members,homo_hydrogenation,Reagent 2,zero,10,-0.497185437195003,0.58
+1,five_members,homo_hydrogenation,Reagent 2,above_zero_below_50,7,-0.21094517830227105,0.39999999999999997
+1,five_members,homo_hydrogenation,Reagent 2,at_least_50,0,,
+2,five_members,all,Catalyst/ligand,zero,434,-5.07546625464408,0.7290322580645161
+2,five_members,all,Catalyst/ligand,above_zero_below_50,259,-0.13566559681661672,0.7382239382239382
+2,five_members,all,Catalyst/ligand,at_least_50,148,22.033658540328236,0.7351351351351351
+2,five_members,all,Reactant 1,zero,513,-4.891425039865018,0.9290448343079922
+2,five_members,all,Reactant 1,above_zero_below_50,301,-1.3972251881928834,0.7495016611295681
+2,five_members,all,Reactant 1,at_least_50,196,14.238940255313505,0.7173469387755104
+2,five_members,all,Reactant 2,zero,297,-1.1693668025144397,0.7555555555555554
+2,five_members,all,Reactant 2,above_zero_below_50,119,0.20215815263917714,0.719327731092437
+2,five_members,all,Reactant 2,at_least_50,47,5.068998147693878,0.5872340425531916
+2,five_members,all,Reactant 3,zero,0,,
+2,five_members,all,Reactant 3,above_zero_below_50,0,,
+2,five_members,all,Reactant 3,at_least_50,0,,
+2,five_members,all,Reagent 1,zero,355,-2.7667421991349213,0.9470422535211267
+2,five_members,all,Reagent 1,above_zero_below_50,224,-0.3248132116926302,0.7696428571428571
+2,five_members,all,Reagent 1,at_least_50,155,11.35315137546269,0.6296774193548387
+2,five_members,all,Reagent 2,zero,9,-0.6042738818460041,0.6666666666666666
+2,five_members,all,Reagent 2,above_zero_below_50,5,-0.06077345870435238,0.52
+2,five_members,all,Reagent 2,at_least_50,1,0.6169921457767487,0.4
+2,five_members,buchwald,Catalyst/ligand,zero,148,-4.567342467023362,0.6459459459459459
+2,five_members,buchwald,Catalyst/ligand,above_zero_below_50,80,-4.518627159195021,0.6325
+2,five_members,buchwald,Catalyst/ligand,at_least_50,28,1.890234046689251,0.6642857142857146
+2,five_members,buchwald,Reactant 1,zero,176,-4.814281905573708,0.8897727272727273
+2,five_members,buchwald,Reactant 1,above_zero_below_50,100,-0.015824804864823835,0.666
+2,five_members,buchwald,Reactant 1,at_least_50,29,14.304232552904509,0.806896551724138
+2,five_members,buchwald,Reactant 2,zero,176,-1.1638165041849293,0.764772727272727
+2,five_members,buchwald,Reactant 2,above_zero_below_50,100,-0.2815819815127179,0.7120000000000001
+2,five_members,buchwald,Reactant 2,at_least_50,29,5.609276650929502,0.613793103448276
+2,five_members,buchwald,Reactant 3,zero,0,,
+2,five_members,buchwald,Reactant 3,above_zero_below_50,0,,
+2,five_members,buchwald,Reactant 3,at_least_50,0,,
+2,five_members,buchwald,Reagent 1,zero,168,-3.7378805827172026,0.9535714285714285
+2,five_members,buchwald,Reagent 1,above_zero_below_50,88,-3.1337211997925563,0.8931818181818181
+2,five_members,buchwald,Reagent 1,at_least_50,28,-0.828249347422804,0.7285714285714288
+2,five_members,buchwald,Reagent 2,zero,0,,
+2,five_members,buchwald,Reagent 2,above_zero_below_50,0,,
+2,five_members,buchwald,Reagent 2,at_least_50,0,,
+2,five_members,ullmann,Catalyst/ligand,zero,121,-6.660789026898787,0.5999999999999999
+2,five_members,ullmann,Catalyst/ligand,above_zero_below_50,18,-5.58049394024743,0.6222222222222222
+2,five_members,ullmann,Catalyst/ligand,at_least_50,18,-2.9753613948822024,0.6444444444444444
+2,five_members,ullmann,Reactant 1,zero,121,-3.9192206611318032,0.996694214876033
+2,five_members,ullmann,Reactant 1,above_zero_below_50,18,2.0523093859354655,0.6888888888888889
+2,five_members,ullmann,Reactant 1,at_least_50,18,22.46195501262943,0.7333333333333333
+2,five_members,ullmann,Reactant 2,zero,121,-1.1774399637210007,0.7421487603305784
+2,five_members,ullmann,Reactant 2,above_zero_below_50,18,3.0174049507257426,0.7444444444444444
+2,five_members,ullmann,Reactant 2,at_least_50,18,4.198549448036486,0.5444444444444445
+2,five_members,ullmann,Reactant 3,zero,0,,
+2,five_members,ullmann,Reactant 3,above_zero_below_50,0,,
+2,five_members,ullmann,Reactant 3,at_least_50,0,,
+2,five_members,ullmann,Reagent 1,zero,121,-2.821994638541513,0.9867768595041323
+2,five_members,ullmann,Reagent 1,above_zero_below_50,18,0.665836239523358,0.7666666666666666
+2,five_members,ullmann,Reagent 1,at_least_50,18,25.92589688383871,0.4000000000000001
+2,five_members,ullmann,Reagent 2,zero,0,,
+2,five_members,ullmann,Reagent 2,above_zero_below_50,0,,
+2,five_members,ullmann,Reagent 2,at_least_50,0,,
+2,five_members,hetero_hydrogenation,Catalyst/ligand,zero,77,-1.3229206016988724,0.8129870129870129
+2,five_members,hetero_hydrogenation,Catalyst/ligand,above_zero_below_50,121,5.503487122097354,0.7553719008264462
+2,five_members,hetero_hydrogenation,Catalyst/ligand,at_least_50,93,34.598443287498846,0.7978494623655916
+2,five_members,hetero_hydrogenation,Reactant 1,zero,77,-8.504273835095491,0.9792207792207793
+2,five_members,hetero_hydrogenation,Reactant 1,above_zero_below_50,121,-4.710280018232085,0.8826446280991735
+2,five_members,hetero_hydrogenation,Reactant 1,at_least_50,93,5.879466071500574,0.6344086021505376
+2,five_members,hetero_hydrogenation,Reactant 2,zero,0,,
+2,five_members,hetero_hydrogenation,Reactant 2,above_zero_below_50,0,,
+2,five_members,hetero_hydrogenation,Reactant 2,at_least_50,0,,
+2,five_members,hetero_hydrogenation,Reactant 3,zero,0,,
+2,five_members,hetero_hydrogenation,Reactant 3,above_zero_below_50,0,,
+2,five_members,hetero_hydrogenation,Reactant 3,at_least_50,0,,
+2,five_members,hetero_hydrogenation,Reagent 1,zero,53,-1.2575550066711347,0.9283018867924528
+2,five_members,hetero_hydrogenation,Reagent 1,above_zero_below_50,94,0.6265526679602075,0.7340425531914893
+2,five_members,hetero_hydrogenation,Reagent 1,at_least_50,62,5.408005076367407,0.5064516129032258
+2,five_members,hetero_hydrogenation,Reagent 2,zero,0,,
+2,five_members,hetero_hydrogenation,Reagent 2,above_zero_below_50,0,,
+2,five_members,hetero_hydrogenation,Reagent 2,at_least_50,0,,
+2,five_members,homo_hydrogenation,Catalyst/ligand,zero,88,-7.033696713755754,0.9727272727272727
+2,five_members,homo_hydrogenation,Catalyst/ligand,above_zero_below_50,40,-5.978006692230702,0.95
+2,five_members,homo_hydrogenation,Catalyst/ligand,at_least_50,9,4.884021114640765,0.4888888888888888
+2,five_members,homo_hydrogenation,Reactant 1,zero,139,-3.8340478041041774,0.8920863309352518
+2,five_members,homo_hydrogenation,Reactant 1,above_zero_below_50,62,1.8390324532204574,0.6419354838709678
+2,five_members,homo_hydrogenation,Reactant 1,at_least_50,56,25.444714484470232,0.8035714285714286
+2,five_members,homo_hydrogenation,Reactant 2,zero,0,,
+2,five_members,homo_hydrogenation,Reactant 2,above_zero_below_50,1,-2.098270797729492,1.0
+2,five_members,homo_hydrogenation,Reactant 2,at_least_50,0,,
+2,five_members,homo_hydrogenation,Reactant 3,zero,0,,
+2,five_members,homo_hydrogenation,Reactant 3,above_zero_below_50,0,,
+2,five_members,homo_hydrogenation,Reactant 3,at_least_50,0,,
+2,five_members,homo_hydrogenation,Reagent 1,zero,13,4.144786447745104,0.5692307692307692
+2,five_members,homo_hydrogenation,Reagent 1,above_zero_below_50,24,5.505345960954824,0.4583333333333333
+2,five_members,homo_hydrogenation,Reagent 1,at_least_50,47,20.87163800597191,0.8212765957446807
+2,five_members,homo_hydrogenation,Reagent 2,zero,9,-0.6042738818460041,0.6666666666666666
+2,five_members,homo_hydrogenation,Reagent 2,above_zero_below_50,5,-0.06077345870435238,0.52
+2,five_members,homo_hydrogenation,Reagent 2,at_least_50,1,0.6169921457767487,0.4
+3,five_members,all,Catalyst/ligand,zero,477,-4.51417990298766,0.9568134171907756
+3,five_members,all,Catalyst/ligand,above_zero_below_50,258,0.14499530827982163,0.7503875968992247
+3,five_members,all,Catalyst/ligand,at_least_50,103,10.247703632109943,0.5611650485436894
+3,five_members,all,Reactant 1,zero,569,-7.539151994179547,0.9599297012302286
+3,five_members,all,Reactant 1,above_zero_below_50,296,-1.884052664494595,0.8236486486486487
+3,five_members,all,Reactant 1,at_least_50,145,21.088605546416908,0.8
+3,five_members,all,Reactant 2,zero,313,-1.2407461385065972,0.9111821086261979
+3,five_members,all,Reactant 2,above_zero_below_50,113,-0.3978125173846812,0.7893805309734514
+3,five_members,all,Reactant 2,at_least_50,36,4.889766844444805,0.7666666666666667
+3,five_members,all,Reactant 3,zero,0,,
+3,five_members,all,Reactant 3,above_zero_below_50,0,,
+3,five_members,all,Reactant 3,at_least_50,0,,
+3,five_members,all,Reagent 1,zero,375,-2.0007161971896887,0.9503999999999999
+3,five_members,all,Reagent 1,above_zero_below_50,181,-1.0485437021709112,0.819889502762431
+3,five_members,all,Reagent 1,at_least_50,105,4.849183771719802,0.7847619047619047
+3,five_members,all,Reagent 2,zero,27,-1.3464039973461897,0.7185185185185186
+3,five_members,all,Reagent 2,above_zero_below_50,8,-0.561182378185913,0.625
+3,five_members,all,Reagent 2,at_least_50,2,3.9358573257923126,0.7
+3,five_members,buchwald,Catalyst/ligand,zero,167,-4.847304381260615,0.9952095808383233
+3,five_members,buchwald,Catalyst/ligand,above_zero_below_50,75,-2.9158296626110873,0.8693333333333334
+3,five_members,buchwald,Catalyst/ligand,at_least_50,22,2.529340354014527,0.6363636363636365
+3,five_members,buchwald,Reactant 1,zero,190,-8.519315543590409,0.9894736842105263
+3,five_members,buchwald,Reactant 1,above_zero_below_50,93,-4.119544968874223,0.7806451612903225
+3,five_members,buchwald,Reactant 1,at_least_50,22,14.880568820779978,0.7272727272727273
+3,five_members,buchwald,Reactant 2,zero,190,-1.2930143190134242,0.9357894736842106
+3,five_members,buchwald,Reactant 2,above_zero_below_50,93,-0.520053598599293,0.7827956989247311
+3,five_members,buchwald,Reactant 2,at_least_50,22,8.091288664259695,0.6909090909090909
+3,five_members,buchwald,Reactant 3,zero,0,,
+3,five_members,buchwald,Reactant 3,above_zero_below_50,0,,
+3,five_members,buchwald,Reactant 3,at_least_50,0,,
+3,five_members,buchwald,Reagent 1,zero,187,-1.9881474092443359,0.9593582887700535
+3,five_members,buchwald,Reagent 1,above_zero_below_50,93,-1.0163665375361841,0.7870967741935483
+3,five_members,buchwald,Reagent 1,at_least_50,22,4.247764778981747,0.5909090909090909
+3,five_members,buchwald,Reagent 2,zero,0,,
+3,five_members,buchwald,Reagent 2,above_zero_below_50,0,,
+3,five_members,buchwald,Reagent 2,at_least_50,0,,
+3,five_members,ullmann,Catalyst/ligand,zero,123,-6.514733374554936,1.0
+3,five_members,ullmann,Catalyst/ligand,above_zero_below_50,20,-4.88789966225624,0.9100000000000001
+3,five_members,ullmann,Catalyst/ligand,at_least_50,14,-2.0468163881983075,0.6285714285714284
+3,five_members,ullmann,Reactant 1,zero,123,-6.532072004845473,0.9967479674796748
+3,five_members,ullmann,Reactant 1,above_zero_below_50,20,3.6334835807979102,0.9
+3,five_members,ullmann,Reactant 1,at_least_50,14,16.710437608616694,0.6571428571428569
+3,five_members,ullmann,Reactant 2,zero,123,-1.1600066726830434,0.873170731707317
+3,five_members,ullmann,Reactant 2,above_zero_below_50,20,0.17060851026326423,0.8200000000000001
+3,five_members,ullmann,Reactant 2,at_least_50,14,-0.14119601526430664,0.8857142857142856
+3,five_members,ullmann,Reactant 3,zero,0,,
+3,five_members,ullmann,Reactant 3,above_zero_below_50,0,,
+3,five_members,ullmann,Reactant 3,at_least_50,0,,
+3,five_members,ullmann,Reagent 1,zero,123,-1.648050556880066,0.9495934959349593
+3,five_members,ullmann,Reagent 1,above_zero_below_50,20,4.210303982868791,0.6799999999999999
+3,five_members,ullmann,Reagent 1,at_least_50,14,34.29594799035362,0.6285714285714284
+3,five_members,ullmann,Reagent 2,zero,0,,
+3,five_members,ullmann,Reagent 2,above_zero_below_50,0,,
+3,five_members,ullmann,Reagent 2,at_least_50,0,,
+3,five_members,hetero_hydrogenation,Catalyst/ligand,zero,98,-0.657888097452874,0.8346938775510202
+3,five_members,hetero_hydrogenation,Catalyst/ligand,above_zero_below_50,137,3.635311938902656,0.6233576642335766
+3,five_members,hetero_hydrogenation,Catalyst/ligand,at_least_50,56,18.857342393280128,0.45
+3,five_members,hetero_hydrogenation,Reactant 1,zero,98,-9.928725857698186,0.9612244897959182
+3,five_members,hetero_hydrogenation,Reactant 1,above_zero_below_50,137,-2.732991576869122,0.8773722627737226
+3,five_members,hetero_hydrogenation,Reactant 1,at_least_50,56,17.228028975640022,0.7678571428571429
+3,five_members,hetero_hydrogenation,Reactant 2,zero,0,,
+3,five_members,hetero_hydrogenation,Reactant 2,above_zero_below_50,0,,
+3,five_members,hetero_hydrogenation,Reactant 2,at_least_50,0,,
+3,five_members,hetero_hydrogenation,Reactant 3,zero,0,,
+3,five_members,hetero_hydrogenation,Reactant 3,above_zero_below_50,0,,
+3,five_members,hetero_hydrogenation,Reactant 3,at_least_50,0,,
+3,five_members,hetero_hydrogenation,Reagent 1,zero,50,-2.9769399506598706,0.92
+3,five_members,hetero_hydrogenation,Reagent 1,above_zero_below_50,50,-3.171623257473111,0.92
+3,five_members,hetero_hydrogenation,Reagent 1,at_least_50,29,-0.66036389890159,0.7310344827586208
+3,five_members,hetero_hydrogenation,Reagent 2,zero,0,,
+3,five_members,hetero_hydrogenation,Reagent 2,above_zero_below_50,0,,
+3,five_members,hetero_hydrogenation,Reagent 2,at_least_50,0,,
+3,five_members,homo_hydrogenation,Catalyst/ligand,zero,89,-5.370547679033172,0.9595505617977529
+3,five_members,homo_hydrogenation,Catalyst/ligand,above_zero_below_50,26,-5.545528005865904,0.9538461538461538
+3,five_members,homo_hydrogenation,Catalyst/ligand,at_least_50,11,-2.498887115446004,0.890909090909091
+3,five_members,homo_hydrogenation,Reactant 1,zero,158,-5.6623262073137335,0.8949367088607594
+3,five_members,homo_hydrogenation,Reactant 1,above_zero_below_50,46,2.764962344130744,0.717391304347826
+3,five_members,homo_hydrogenation,Reactant 1,at_least_50,53,28.90112341541164,0.9018867924528301
+3,five_members,homo_hydrogenation,Reactant 2,zero,0,,
+3,five_members,homo_hydrogenation,Reactant 2,above_zero_below_50,0,,
+3,five_members,homo_hydrogenation,Reactant 2,at_least_50,0,,
+3,five_members,homo_hydrogenation,Reactant 3,zero,0,,
+3,five_members,homo_hydrogenation,Reactant 3,above_zero_below_50,0,,
+3,five_members,homo_hydrogenation,Reactant 3,at_least_50,0,,
+3,five_members,homo_hydrogenation,Reagent 1,zero,15,-1.795186159213384,0.9466666666666667
+3,five_members,homo_hydrogenation,Reagent 1,above_zero_below_50,18,-1.160513271432784,0.8666666666666667
+3,five_members,homo_hydrogenation,Reagent 1,at_least_50,40,-1.1319811975955965,0.985
+3,five_members,homo_hydrogenation,Reagent 2,zero,27,-1.3464039973461897,0.7185185185185186
+3,five_members,homo_hydrogenation,Reagent 2,above_zero_below_50,8,-0.561182378185913,0.625
+3,five_members,homo_hydrogenation,Reagent 2,at_least_50,2,3.9358573257923126,0.7
+4,five_members,all,Catalyst/ligand,zero,510,-4.6767812005481595,0.9227450980392158
+4,five_members,all,Catalyst/ligand,above_zero_below_50,268,-1.3352395510453898,0.7425373134328358
+4,five_members,all,Catalyst/ligand,at_least_50,76,12.772701977305482,0.5263157894736842
+4,five_members,all,Reactant 1,zero,579,-7.472785297425992,0.9633851468048359
+4,five_members,all,Reactant 1,above_zero_below_50,312,-1.5575377362383267,0.8269230769230769
+4,five_members,all,Reactant 1,at_least_50,119,19.783104889515883,0.7747899159663866
+4,five_members,all,Reactant 2,zero,326,-1.1488006800316892,0.8576687116564417
+4,five_members,all,Reactant 2,above_zero_below_50,116,0.801046559913084,0.7637931034482758
+4,five_members,all,Reactant 2,at_least_50,36,5.320521330228075,0.6999999999999998
+4,five_members,all,Reactant 3,zero,0,,
+4,five_members,all,Reactant 3,above_zero_below_50,0,,
+4,five_members,all,Reactant 3,at_least_50,0,,
+4,five_members,all,Reagent 1,zero,399,-3.0656510619306587,0.9598997493734335
+4,five_members,all,Reagent 1,above_zero_below_50,180,-1.6465862493030727,0.8444444444444443
+4,five_members,all,Reagent 1,at_least_50,90,8.436864363447658,0.6666666666666666
+4,five_members,all,Reagent 2,zero,14,-0.321487076527306,0.6142857142857141
+4,five_members,all,Reagent 2,above_zero_below_50,10,-0.690218314807862,0.82
+4,five_members,all,Reagent 2,at_least_50,1,0.5360675036907196,0.6
+4,five_members,buchwald,Catalyst/ligand,zero,179,-4.952155115882029,0.9474860335195532
+4,five_members,buchwald,Catalyst/ligand,above_zero_below_50,72,-2.318936360047923,0.7638888888888888
+4,five_members,buchwald,Catalyst/ligand,at_least_50,18,15.122306436856483,0.6666666666666665
+4,five_members,buchwald,Reactant 1,zero,200,-6.621457453872776,0.9640000000000001
+4,five_members,buchwald,Reactant 1,above_zero_below_50,85,0.4085664007944221,0.8094117647058826
+4,five_members,buchwald,Reactant 1,at_least_50,20,19.970873668547718,0.75
+4,five_members,buchwald,Reactant 2,zero,200,-1.1386651994963177,0.851
+4,five_members,buchwald,Reactant 2,above_zero_below_50,85,1.4817609085471315,0.72
+4,five_members,buchwald,Reactant 2,at_least_50,20,6.632479781759902,0.64
+4,five_members,buchwald,Reactant 3,zero,0,,
+4,five_members,buchwald,Reactant 3,above_zero_below_50,0,,
+4,five_members,buchwald,Reactant 3,at_least_50,0,,
+4,five_members,buchwald,Reagent 1,zero,191,-3.8793339318942017,0.9895287958115183
+4,five_members,buchwald,Reagent 1,above_zero_below_50,82,-2.8755480812090197,0.9073170731707317
+4,five_members,buchwald,Reagent 1,at_least_50,16,0.2646089127287269,0.7375
+4,five_members,buchwald,Reagent 2,zero,0,,
+4,five_members,buchwald,Reagent 2,above_zero_below_50,0,,
+4,five_members,buchwald,Reagent 2,at_least_50,0,,
+4,five_members,ullmann,Catalyst/ligand,zero,124,-6.447859947113019,0.9838709677419355
+4,five_members,ullmann,Catalyst/ligand,above_zero_below_50,17,-5.806851221358075,0.9529411764705882
+4,five_members,ullmann,Catalyst/ligand,at_least_50,16,3.3524336169473825,0.4375
+4,five_members,ullmann,Reactant 1,zero,124,-5.736688606849603,0.9870967741935485
+4,five_members,ullmann,Reactant 1,above_zero_below_50,17,-3.4847374944125904,0.9764705882352942
+4,five_members,ullmann,Reactant 1,at_least_50,16,14.339124011993409,0.75
+4,five_members,ullmann,Reactant 2,zero,124,-1.1511071146115186,0.8661290322580644
+4,five_members,ullmann,Reactant 2,above_zero_below_50,17,-0.27984589688918177,0.788235294117647
+4,five_members,ullmann,Reactant 2,at_least_50,16,3.680573265813291,0.7749999999999999
+4,five_members,ullmann,Reactant 3,zero,0,,
+4,five_members,ullmann,Reactant 3,above_zero_below_50,0,,
+4,five_members,ullmann,Reactant 3,at_least_50,0,,
+4,five_members,ullmann,Reagent 1,zero,124,-3.4102698512991227,0.9741935483870967
+4,five_members,ullmann,Reagent 1,above_zero_below_50,17,-0.774219952611362,0.8941176470588236
+4,five_members,ullmann,Reagent 1,at_least_50,16,29.1334037813358,0.8500000000000001
+4,five_members,ullmann,Reagent 2,zero,0,,
+4,five_members,ullmann,Reagent 2,above_zero_below_50,0,,
+4,five_members,ullmann,Reagent 2,at_least_50,0,,
+4,five_members,hetero_hydrogenation,Catalyst/ligand,zero,127,-0.8317146789605225,0.7937007874015747
+4,five_members,hetero_hydrogenation,Catalyst/ligand,above_zero_below_50,130,1.3836961852443905,0.6507692307692308
+4,five_members,hetero_hydrogenation,Catalyst/ligand,at_least_50,34,19.298360755864312,0.4411764705882353
+4,five_members,hetero_hydrogenation,Reactant 1,zero,127,-9.980890954057065,0.9606299212598425
+4,five_members,hetero_hydrogenation,Reactant 1,above_zero_below_50,130,-6.7863458317747485,0.8553846153846153
+4,five_members,hetero_hydrogenation,Reactant 1,at_least_50,34,8.6003331456936,0.6529411764705884
+4,five_members,hetero_hydrogenation,Reactant 2,zero,0,,
+4,five_members,hetero_hydrogenation,Reactant 2,above_zero_below_50,0,,
+4,five_members,hetero_hydrogenation,Reactant 2,at_least_50,0,,
+4,five_members,hetero_hydrogenation,Reactant 3,zero,0,,
+4,five_members,hetero_hydrogenation,Reactant 3,above_zero_below_50,0,,
+4,five_members,hetero_hydrogenation,Reactant 3,at_least_50,0,,
+4,five_members,hetero_hydrogenation,Reagent 1,zero,77,-0.7226700706770282,0.8961038961038961
+4,five_members,hetero_hydrogenation,Reagent 1,above_zero_below_50,59,-0.4866387721024833,0.8338983050847458
+4,five_members,hetero_hydrogenation,Reagent 1,at_least_50,17,3.414488976470688,0.5882352941176471
+4,five_members,hetero_hydrogenation,Reagent 2,zero,0,,
+4,five_members,hetero_hydrogenation,Reagent 2,above_zero_below_50,0,,
+4,five_members,hetero_hydrogenation,Reagent 2,at_least_50,0,,
+4,five_members,homo_hydrogenation,Catalyst/ligand,zero,80,-7.419503110833466,0.9774999999999998
+4,five_members,homo_hydrogenation,Catalyst/ligand,above_zero_below_50,49,-5.551935001538724,0.8816326530612245
+4,five_members,homo_hydrogenation,Catalyst/ligand,at_least_50,8,-1.4074211448431015,0.75
+4,five_members,homo_hydrogenation,Reactant 1,zero,128,-7.996317640785128,0.9421875
+4,five_members,homo_hydrogenation,Reactant 1,above_zero_below_50,80,5.259819722023094,0.7675000000000001
+4,five_members,homo_hydrogenation,Reactant 1,at_least_50,49,29.24356525175425,0.8775510204081632
+4,five_members,homo_hydrogenation,Reactant 2,zero,2,-2.019349789619446,1.0
+4,five_members,homo_hydrogenation,Reactant 2,above_zero_below_50,14,-2.0193497163908822,1.0
+4,five_members,homo_hydrogenation,Reactant 2,at_least_50,0,,
+4,five_members,homo_hydrogenation,Reactant 3,zero,0,,
+4,five_members,homo_hydrogenation,Reactant 3,above_zero_below_50,0,,
+4,five_members,homo_hydrogenation,Reactant 3,at_least_50,0,,
+4,five_members,homo_hydrogenation,Reagent 1,zero,7,-0.5318479593311037,0.6
+4,five_members,homo_hydrogenation,Reagent 1,above_zero_below_50,22,-0.8507797939533538,0.5999999999999999
+4,five_members,homo_hydrogenation,Reagent 1,at_least_50,41,5.631787244030615,0.6000000000000001
+4,five_members,homo_hydrogenation,Reagent 2,zero,14,-0.321487076527306,0.6142857142857141
+4,five_members,homo_hydrogenation,Reagent 2,above_zero_below_50,10,-0.690218314807862,0.82
+4,five_members,homo_hydrogenation,Reagent 2,at_least_50,1,0.5360675036907196,0.6

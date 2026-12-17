@@ -10,8 +10,10 @@ which reaction conditions to run and which to skip. The study asks how far yield
 agreement between ensemble members and component contributions support those choices on
 high-throughput experimentation data from four catalytic reaction classes.
 
-This repository covers the data, the grouped splits, the models and their training. The post hoc
-screening analyses are described in the paper and are not part of this code.
+This repository covers the data, the grouped splits, the models and their training. The numerical
+outputs of the post hoc screening, calibration and attribution analyses are in `analysis/results/`,
+with the scripts that produced them in `analysis/scripts/` (see `analysis/README.md` for what can and
+cannot be rerun from this repository).
 
 ## Models
 
@@ -61,6 +63,7 @@ How to read these numbers:
 | `data/` | HiTEA reaction files and the split of every reaction in each evaluation |
 | `models/gnn/` | 20 trained GNN members (four evaluations, five members each) |
 | `results/` | Calibration and test predictions, member outputs and performance tables |
+| `analysis/` | Outputs of the screening, calibration, attribution and baseline analyses (`results/`) and the scripts that produced them (`scripts/`, for inspection) |
 | `tests/` | Checks of the numerical form of the loss |
 
 ## Installation

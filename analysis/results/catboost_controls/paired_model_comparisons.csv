@@ -1,0 +1,25 @@
+evaluation,stratum,comparison,n,groups,delta_mae,low,high,valid_replicates,meaning
+1,pooled,GNN minus CatBoost molecular,1010,336,-0.4885441110760762,-1.238388961067492,0.2296079529095526,5000,First model minus second; negative means lower MAE for first.
+1,nonzero,GNN minus CatBoost molecular,377,147,-0.9324102132498328,-2.1562472953501177,0.27991479799497176,5000,First model minus second; negative means lower MAE for first.
+1,pooled,GNN minus CatBoost metadata,1010,336,-1.1503867085711181,-1.9302898364071428,-0.48852861419365495,5000,First model minus second; negative means lower MAE for first.
+1,nonzero,GNN minus CatBoost metadata,377,147,-1.6948036647723423,-2.92725953699279,-0.48133363442716737,5000,First model minus second; negative means lower MAE for first.
+1,pooled,CatBoost metadata minus CatBoost molecular,1010,336,0.6618425974950415,0.2920825482505416,1.0411662165533309,5000,First model minus second; negative means lower MAE for first.
+1,nonzero,CatBoost metadata minus CatBoost molecular,377,147,0.7623934515225098,0.1266601674016601,1.3886202789401187,5000,First model minus second; negative means lower MAE for first.
+2,pooled,GNN minus CatBoost molecular,1010,336,-1.3688399196077263,-2.2736861753409956,-0.35633877726195873,5000,First model minus second; negative means lower MAE for first.
+2,nonzero,GNN minus CatBoost molecular,497,168,-1.7992926163003415,-3.2380636271169503,-0.4248351400272027,5000,First model minus second; negative means lower MAE for first.
+2,pooled,GNN minus CatBoost metadata,1010,336,-1.4477940273744305,-2.3213592303998065,-0.57292503934125,5000,First model minus second; negative means lower MAE for first.
+2,nonzero,GNN minus CatBoost metadata,497,168,-2.0852397242355187,-3.5917110195289776,-0.4881797225965139,5000,First model minus second; negative means lower MAE for first.
+2,pooled,CatBoost metadata minus CatBoost molecular,1010,336,0.0789541077667041,-0.3779628777608099,0.5190902058854217,5000,First model minus second; negative means lower MAE for first.
+2,nonzero,CatBoost metadata minus CatBoost molecular,497,168,0.28594710793517725,-0.4298031623567476,0.9097354968752948,5000,First model minus second; negative means lower MAE for first.
+3,pooled,GNN minus CatBoost molecular,1010,336,-0.8629745662579817,-2.0484610948621564,0.43896986271778604,5000,First model minus second; negative means lower MAE for first.
+3,nonzero,GNN minus CatBoost molecular,441,151,0.9507891577490264,-1.2781256859258268,3.7531071551300688,5000,First model minus second; negative means lower MAE for first.
+3,pooled,GNN minus CatBoost metadata,1010,336,-1.4216797615950023,-2.4731177884301814,-0.2568228346715423,5000,First model minus second; negative means lower MAE for first.
+3,nonzero,GNN minus CatBoost metadata,441,151,0.23869469940307964,-1.6642206968663096,2.5279846503971237,5000,First model minus second; negative means lower MAE for first.
+3,pooled,CatBoost metadata minus CatBoost molecular,1010,336,0.5587051953370208,0.1866563987403594,0.9221612407952872,5000,First model minus second; negative means lower MAE for first.
+3,nonzero,CatBoost metadata minus CatBoost molecular,441,151,0.7120944583459468,0.02000213950686861,1.3743948007972624,5000,First model minus second; negative means lower MAE for first.
+4,pooled,GNN minus CatBoost molecular,1010,336,-0.9427351752097204,-1.7402129279828724,0.03235058128580766,5000,First model minus second; negative means lower MAE for first.
+4,nonzero,GNN minus CatBoost molecular,431,151,0.31148027306168796,-1.5336194527783178,2.3370365812586402,5000,First model minus second; negative means lower MAE for first.
+4,pooled,GNN minus CatBoost metadata,1010,336,-1.8068734503154344,-2.6721653636936336,-0.8615551488850209,5000,First model minus second; negative means lower MAE for first.
+4,nonzero,GNN minus CatBoost metadata,431,151,-0.6650625757089027,-2.6588460908267586,1.3216983696948479,5000,First model minus second; negative means lower MAE for first.
+4,pooled,CatBoost metadata minus CatBoost molecular,1010,336,0.8641382751057143,0.46913815368579775,1.2180751857908856,5000,First model minus second; negative means lower MAE for first.
+4,nonzero,CatBoost metadata minus CatBoost molecular,431,151,0.9765428487705909,0.19064054747113016,1.6544002108499656,5000,First model minus second; negative means lower MAE for first.

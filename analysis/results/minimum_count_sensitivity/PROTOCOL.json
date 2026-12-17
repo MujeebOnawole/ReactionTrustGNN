@@ -1,0 +1,31 @@
+{
+  "scope": "Post hoc sensitivity; no independent validation or replacement operating rule.",
+  "inputs": {
+    "reports/policy_followup_20261101/conservative_grid.csv": "5cd62b8e719da40de52c1773da31dd75c56fc5559d3b4ae249d04b52f4e20f57",
+    "reports/policy_followup_20261101/candidate_predictions.csv": "613bebe17941b86ba3682dd003813328b460186783776706141841c6ccb72b88"
+  },
+  "minimums": [
+    30,
+    50,
+    100
+  ],
+  "fixed_lower_target": 0.8,
+  "fixed_bootstrap_quantile": 0.05,
+  "fixed_yield_grid": [
+    0,
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90,
+    100
+  ],
+  "bootstrap_draws": 5000,
+  "selection": "Greatest calibration selected count satisfying minimum and existing lower bound; ties smaller cutoff. No test labels enter selection.",
+  "test_reporting": "All passing distinct test candidates before library budget truncation; undefined precision for empty sets.",
+  "provenance": "The 100-case minimum and lower-bound policy were introduced after prior test inspection. The 30/50 minima are further post hoc sensitivity checks requested during review. No preferred minimum is chosen using test outcomes."
+}

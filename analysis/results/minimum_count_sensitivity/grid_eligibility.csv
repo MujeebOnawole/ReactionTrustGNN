@@ -1,0 +1,397 @@
+evaluation,model,minimum,cutoff,n,lower,count_pass,lower_pass,eligible
+1,CatBoost metadata,30,0.0,869,0.11711569164100809,True,False,False
+1,CatBoost metadata,30,10.0,399,0.30281549856910384,True,False,False
+1,CatBoost metadata,30,20.0,256,0.48683862433862435,True,False,False
+1,CatBoost metadata,30,30.0,188,0.6111111111111112,True,False,False
+1,CatBoost metadata,30,40.0,149,0.7142857142857143,True,False,False
+1,CatBoost metadata,30,50.0,98,0.8,True,True,True
+1,CatBoost metadata,30,60.0,81,0.8620689655172413,True,True,True
+1,CatBoost metadata,30,70.0,47,0.7727272727272727,True,False,False
+1,CatBoost metadata,30,80.0,13,0.8,False,True,False
+1,CatBoost metadata,30,90.0,0,,False,False,False
+1,CatBoost metadata,30,100.0,0,,False,False,False
+1,CatBoost metadata,50,0.0,869,0.11711569164100809,True,False,False
+1,CatBoost metadata,50,10.0,399,0.30281549856910384,True,False,False
+1,CatBoost metadata,50,20.0,256,0.48683862433862435,True,False,False
+1,CatBoost metadata,50,30.0,188,0.6111111111111112,True,False,False
+1,CatBoost metadata,50,40.0,149,0.7142857142857143,True,False,False
+1,CatBoost metadata,50,50.0,98,0.8,True,True,True
+1,CatBoost metadata,50,60.0,81,0.8620689655172413,True,True,True
+1,CatBoost metadata,50,70.0,47,0.7727272727272727,False,False,False
+1,CatBoost metadata,50,80.0,13,0.8,False,True,False
+1,CatBoost metadata,50,90.0,0,,False,False,False
+1,CatBoost metadata,50,100.0,0,,False,False,False
+1,CatBoost metadata,100,0.0,869,0.11711569164100809,True,False,False
+1,CatBoost metadata,100,10.0,399,0.30281549856910384,True,False,False
+1,CatBoost metadata,100,20.0,256,0.48683862433862435,True,False,False
+1,CatBoost metadata,100,30.0,188,0.6111111111111112,True,False,False
+1,CatBoost metadata,100,40.0,149,0.7142857142857143,True,False,False
+1,CatBoost metadata,100,50.0,98,0.8,False,True,False
+1,CatBoost metadata,100,60.0,81,0.8620689655172413,False,True,False
+1,CatBoost metadata,100,70.0,47,0.7727272727272727,False,False,False
+1,CatBoost metadata,100,80.0,13,0.8,False,True,False
+1,CatBoost metadata,100,90.0,0,,False,False,False
+1,CatBoost metadata,100,100.0,0,,False,False,False
+1,CatBoost molecular,30,0.0,836,0.12265939388811627,True,False,False
+1,CatBoost molecular,30,10.0,381,0.32075471698113206,True,False,False
+1,CatBoost molecular,30,20.0,272,0.472851179827924,True,False,False
+1,CatBoost molecular,30,30.0,200,0.6056255501760563,True,False,False
+1,CatBoost molecular,30,40.0,113,0.711848109517601,True,False,False
+1,CatBoost molecular,30,50.0,98,0.7419354838709677,True,False,False
+1,CatBoost molecular,30,60.0,73,0.8181818181818182,True,True,True
+1,CatBoost molecular,30,70.0,63,0.8,True,True,True
+1,CatBoost molecular,30,80.0,15,0.7142857142857143,False,False,False
+1,CatBoost molecular,30,90.0,0,,False,False,False
+1,CatBoost molecular,30,100.0,0,,False,False,False
+1,CatBoost molecular,50,0.0,836,0.12265939388811627,True,False,False
+1,CatBoost molecular,50,10.0,381,0.32075471698113206,True,False,False
+1,CatBoost molecular,50,20.0,272,0.472851179827924,True,False,False
+1,CatBoost molecular,50,30.0,200,0.6056255501760563,True,False,False
+1,CatBoost molecular,50,40.0,113,0.711848109517601,True,False,False
+1,CatBoost molecular,50,50.0,98,0.7419354838709677,True,False,False
+1,CatBoost molecular,50,60.0,73,0.8181818181818182,True,True,True
+1,CatBoost molecular,50,70.0,63,0.8,True,True,True
+1,CatBoost molecular,50,80.0,15,0.7142857142857143,False,False,False
+1,CatBoost molecular,50,90.0,0,,False,False,False
+1,CatBoost molecular,50,100.0,0,,False,False,False
+1,CatBoost molecular,100,0.0,836,0.12265939388811627,True,False,False
+1,CatBoost molecular,100,10.0,381,0.32075471698113206,True,False,False
+1,CatBoost molecular,100,20.0,272,0.472851179827924,True,False,False
+1,CatBoost molecular,100,30.0,200,0.6056255501760563,True,False,False
+1,CatBoost molecular,100,40.0,113,0.711848109517601,True,False,False
+1,CatBoost molecular,100,50.0,98,0.7419354838709677,False,False,False
+1,CatBoost molecular,100,60.0,73,0.8181818181818182,False,True,False
+1,CatBoost molecular,100,70.0,63,0.8,False,True,False
+1,CatBoost molecular,100,80.0,15,0.7142857142857143,False,False,False
+1,CatBoost molecular,100,90.0,0,,False,False,False
+1,CatBoost molecular,100,100.0,0,,False,False,False
+1,GNN,30,0.0,802,0.12898750005562454,True,False,False
+1,GNN,30,10.0,333,0.36538163848535365,True,False,False
+1,GNN,30,20.0,233,0.40794262383733504,True,False,False
+1,GNN,30,30.0,150,0.4901829188051059,True,False,False
+1,GNN,30,40.0,115,0.5609571322985958,True,False,False
+1,GNN,30,50.0,95,0.7199649122807017,True,False,False
+1,GNN,30,60.0,81,0.7777777777777778,True,False,False
+1,GNN,30,70.0,27,0.75,False,False,False
+1,GNN,30,80.0,6,0.75,False,False,False
+1,GNN,30,90.0,0,,False,False,False
+1,GNN,30,100.0,0,,False,False,False
+1,GNN,50,0.0,802,0.12898750005562454,True,False,False
+1,GNN,50,10.0,333,0.36538163848535365,True,False,False
+1,GNN,50,20.0,233,0.40794262383733504,True,False,False
+1,GNN,50,30.0,150,0.4901829188051059,True,False,False
+1,GNN,50,40.0,115,0.5609571322985958,True,False,False
+1,GNN,50,50.0,95,0.7199649122807017,True,False,False
+1,GNN,50,60.0,81,0.7777777777777778,True,False,False
+1,GNN,50,70.0,27,0.75,False,False,False
+1,GNN,50,80.0,6,0.75,False,False,False
+1,GNN,50,90.0,0,,False,False,False
+1,GNN,50,100.0,0,,False,False,False
+1,GNN,100,0.0,802,0.12898750005562454,True,False,False
+1,GNN,100,10.0,333,0.36538163848535365,True,False,False
+1,GNN,100,20.0,233,0.40794262383733504,True,False,False
+1,GNN,100,30.0,150,0.4901829188051059,True,False,False
+1,GNN,100,40.0,115,0.5609571322985958,True,False,False
+1,GNN,100,50.0,95,0.7199649122807017,False,False,False
+1,GNN,100,60.0,81,0.7777777777777778,False,False,False
+1,GNN,100,70.0,27,0.75,False,False,False
+1,GNN,100,80.0,6,0.75,False,False,False
+1,GNN,100,90.0,0,,False,False,False
+1,GNN,100,100.0,0,,False,False,False
+2,CatBoost metadata,30,0.0,849,0.10901631568962246,True,False,False
+2,CatBoost metadata,30,10.0,347,0.30363663573780303,True,False,False
+2,CatBoost metadata,30,20.0,252,0.44735023041474653,True,False,False
+2,CatBoost metadata,30,30.0,210,0.5476190476190477,True,False,False
+2,CatBoost metadata,30,40.0,166,0.5850464167662986,True,False,False
+2,CatBoost metadata,30,50.0,110,0.6140264026402641,True,False,False
+2,CatBoost metadata,30,60.0,72,0.706425831202046,True,False,False
+2,CatBoost metadata,30,70.0,25,0.8148148148148148,False,True,False
+2,CatBoost metadata,30,80.0,0,,False,False,False
+2,CatBoost metadata,30,90.0,0,,False,False,False
+2,CatBoost metadata,30,100.0,0,,False,False,False
+2,CatBoost metadata,50,0.0,849,0.10901631568962246,True,False,False
+2,CatBoost metadata,50,10.0,347,0.30363663573780303,True,False,False
+2,CatBoost metadata,50,20.0,252,0.44735023041474653,True,False,False
+2,CatBoost metadata,50,30.0,210,0.5476190476190477,True,False,False
+2,CatBoost metadata,50,40.0,166,0.5850464167662986,True,False,False
+2,CatBoost metadata,50,50.0,110,0.6140264026402641,True,False,False
+2,CatBoost metadata,50,60.0,72,0.706425831202046,True,False,False
+2,CatBoost metadata,50,70.0,25,0.8148148148148148,False,True,False
+2,CatBoost metadata,50,80.0,0,,False,False,False
+2,CatBoost metadata,50,90.0,0,,False,False,False
+2,CatBoost metadata,50,100.0,0,,False,False,False
+2,CatBoost metadata,100,0.0,849,0.10901631568962246,True,False,False
+2,CatBoost metadata,100,10.0,347,0.30363663573780303,True,False,False
+2,CatBoost metadata,100,20.0,252,0.44735023041474653,True,False,False
+2,CatBoost metadata,100,30.0,210,0.5476190476190477,True,False,False
+2,CatBoost metadata,100,40.0,166,0.5850464167662986,True,False,False
+2,CatBoost metadata,100,50.0,110,0.6140264026402641,True,False,False
+2,CatBoost metadata,100,60.0,72,0.706425831202046,False,False,False
+2,CatBoost metadata,100,70.0,25,0.8148148148148148,False,True,False
+2,CatBoost metadata,100,80.0,0,,False,False,False
+2,CatBoost metadata,100,90.0,0,,False,False,False
+2,CatBoost metadata,100,100.0,0,,False,False,False
+2,CatBoost molecular,30,0.0,827,0.11282250860826022,True,False,False
+2,CatBoost molecular,30,10.0,338,0.31099858690532267,True,False,False
+2,CatBoost molecular,30,20.0,263,0.40414507772020725,True,False,False
+2,CatBoost molecular,30,30.0,230,0.49274280770062734,True,False,False
+2,CatBoost molecular,30,40.0,150,0.598892349688528,True,False,False
+2,CatBoost molecular,30,50.0,103,0.5802345679012346,True,False,False
+2,CatBoost molecular,30,60.0,56,0.653806907378336,True,False,False
+2,CatBoost molecular,30,70.0,4,1.0,False,True,False
+2,CatBoost molecular,30,80.0,0,,False,False,False
+2,CatBoost molecular,30,90.0,0,,False,False,False
+2,CatBoost molecular,30,100.0,0,,False,False,False
+2,CatBoost molecular,50,0.0,827,0.11282250860826022,True,False,False
+2,CatBoost molecular,50,10.0,338,0.31099858690532267,True,False,False
+2,CatBoost molecular,50,20.0,263,0.40414507772020725,True,False,False
+2,CatBoost molecular,50,30.0,230,0.49274280770062734,True,False,False
+2,CatBoost molecular,50,40.0,150,0.598892349688528,True,False,False
+2,CatBoost molecular,50,50.0,103,0.5802345679012346,True,False,False
+2,CatBoost molecular,50,60.0,56,0.653806907378336,True,False,False
+2,CatBoost molecular,50,70.0,4,1.0,False,True,False
+2,CatBoost molecular,50,80.0,0,,False,False,False
+2,CatBoost molecular,50,90.0,0,,False,False,False
+2,CatBoost molecular,50,100.0,0,,False,False,False
+2,CatBoost molecular,100,0.0,827,0.11282250860826022,True,False,False
+2,CatBoost molecular,100,10.0,338,0.31099858690532267,True,False,False
+2,CatBoost molecular,100,20.0,263,0.40414507772020725,True,False,False
+2,CatBoost molecular,100,30.0,230,0.49274280770062734,True,False,False
+2,CatBoost molecular,100,40.0,150,0.598892349688528,True,False,False
+2,CatBoost molecular,100,50.0,103,0.5802345679012346,True,False,False
+2,CatBoost molecular,100,60.0,56,0.653806907378336,False,False,False
+2,CatBoost molecular,100,70.0,4,1.0,False,True,False
+2,CatBoost molecular,100,80.0,0,,False,False,False
+2,CatBoost molecular,100,90.0,0,,False,False,False
+2,CatBoost molecular,100,100.0,0,,False,False,False
+2,GNN,30,0.0,866,0.10506208382295339,True,False,False
+2,GNN,30,10.0,284,0.393172268907563,True,False,False
+2,GNN,30,20.0,214,0.5,True,False,False
+2,GNN,30,30.0,165,0.5423728813559322,True,False,False
+2,GNN,30,40.0,136,0.5967600452744766,True,False,False
+2,GNN,30,50.0,98,0.7261712749615975,True,False,False
+2,GNN,30,60.0,62,0.6980912681000438,True,False,False
+2,GNN,30,70.0,19,0.75,False,False,False
+2,GNN,30,80.0,2,1.0,False,True,False
+2,GNN,30,90.0,0,,False,False,False
+2,GNN,30,100.0,0,,False,False,False
+2,GNN,50,0.0,866,0.10506208382295339,True,False,False
+2,GNN,50,10.0,284,0.393172268907563,True,False,False
+2,GNN,50,20.0,214,0.5,True,False,False
+2,GNN,50,30.0,165,0.5423728813559322,True,False,False
+2,GNN,50,40.0,136,0.5967600452744766,True,False,False
+2,GNN,50,50.0,98,0.7261712749615975,True,False,False
+2,GNN,50,60.0,62,0.6980912681000438,True,False,False
+2,GNN,50,70.0,19,0.75,False,False,False
+2,GNN,50,80.0,2,1.0,False,True,False
+2,GNN,50,90.0,0,,False,False,False
+2,GNN,50,100.0,0,,False,False,False
+2,GNN,100,0.0,866,0.10506208382295339,True,False,False
+2,GNN,100,10.0,284,0.393172268907563,True,False,False
+2,GNN,100,20.0,214,0.5,True,False,False
+2,GNN,100,30.0,165,0.5423728813559322,True,False,False
+2,GNN,100,40.0,136,0.5967600452744766,True,False,False
+2,GNN,100,50.0,98,0.7261712749615975,False,False,False
+2,GNN,100,60.0,62,0.6980912681000438,False,False,False
+2,GNN,100,70.0,19,0.75,False,False,False
+2,GNN,100,80.0,2,1.0,False,True,False
+2,GNN,100,90.0,0,,False,False,False
+2,GNN,100,100.0,0,,False,False,False
+3,CatBoost metadata,30,0.0,841,0.09150127530687072,True,False,False
+3,CatBoost metadata,30,10.0,368,0.22329800184080045,True,False,False
+3,CatBoost metadata,30,20.0,242,0.321046511627907,True,False,False
+3,CatBoost metadata,30,30.0,161,0.5217391304347826,True,False,False
+3,CatBoost metadata,30,40.0,103,0.6105263157894737,True,False,False
+3,CatBoost metadata,30,50.0,65,0.6875,True,False,False
+3,CatBoost metadata,30,60.0,46,0.75,True,False,False
+3,CatBoost metadata,30,70.0,28,0.6,False,False,False
+3,CatBoost metadata,30,80.0,10,0.9,False,True,False
+3,CatBoost metadata,30,90.0,0,,False,False,False
+3,CatBoost metadata,30,100.0,0,,False,False,False
+3,CatBoost metadata,50,0.0,841,0.09150127530687072,True,False,False
+3,CatBoost metadata,50,10.0,368,0.22329800184080045,True,False,False
+3,CatBoost metadata,50,20.0,242,0.321046511627907,True,False,False
+3,CatBoost metadata,50,30.0,161,0.5217391304347826,True,False,False
+3,CatBoost metadata,50,40.0,103,0.6105263157894737,True,False,False
+3,CatBoost metadata,50,50.0,65,0.6875,True,False,False
+3,CatBoost metadata,50,60.0,46,0.75,False,False,False
+3,CatBoost metadata,50,70.0,28,0.6,False,False,False
+3,CatBoost metadata,50,80.0,10,0.9,False,True,False
+3,CatBoost metadata,50,90.0,0,,False,False,False
+3,CatBoost metadata,50,100.0,0,,False,False,False
+3,CatBoost metadata,100,0.0,841,0.09150127530687072,True,False,False
+3,CatBoost metadata,100,10.0,368,0.22329800184080045,True,False,False
+3,CatBoost metadata,100,20.0,242,0.321046511627907,True,False,False
+3,CatBoost metadata,100,30.0,161,0.5217391304347826,True,False,False
+3,CatBoost metadata,100,40.0,103,0.6105263157894737,True,False,False
+3,CatBoost metadata,100,50.0,65,0.6875,False,False,False
+3,CatBoost metadata,100,60.0,46,0.75,False,False,False
+3,CatBoost metadata,100,70.0,28,0.6,False,False,False
+3,CatBoost metadata,100,80.0,10,0.9,False,True,False
+3,CatBoost metadata,100,90.0,0,,False,False,False
+3,CatBoost metadata,100,100.0,0,,False,False,False
+3,CatBoost molecular,30,0.0,853,0.09102139732828939,True,False,False
+3,CatBoost molecular,30,10.0,322,0.2660855797206282,True,False,False
+3,CatBoost molecular,30,20.0,227,0.36148479427549196,True,False,False
+3,CatBoost molecular,30,30.0,150,0.4934887030777442,True,False,False
+3,CatBoost molecular,30,40.0,115,0.5918069417548041,True,False,False
+3,CatBoost molecular,30,50.0,60,0.6060207336523127,True,False,False
+3,CatBoost molecular,30,60.0,48,0.8061369000786782,True,True,True
+3,CatBoost molecular,30,70.0,30,0.9555555555555556,True,True,True
+3,CatBoost molecular,30,80.0,0,,False,False,False
+3,CatBoost molecular,30,90.0,0,,False,False,False
+3,CatBoost molecular,30,100.0,0,,False,False,False
+3,CatBoost molecular,50,0.0,853,0.09102139732828939,True,False,False
+3,CatBoost molecular,50,10.0,322,0.2660855797206282,True,False,False
+3,CatBoost molecular,50,20.0,227,0.36148479427549196,True,False,False
+3,CatBoost molecular,50,30.0,150,0.4934887030777442,True,False,False
+3,CatBoost molecular,50,40.0,115,0.5918069417548041,True,False,False
+3,CatBoost molecular,50,50.0,60,0.6060207336523127,True,False,False
+3,CatBoost molecular,50,60.0,48,0.8061369000786782,False,True,False
+3,CatBoost molecular,50,70.0,30,0.9555555555555556,False,True,False
+3,CatBoost molecular,50,80.0,0,,False,False,False
+3,CatBoost molecular,50,90.0,0,,False,False,False
+3,CatBoost molecular,50,100.0,0,,False,False,False
+3,CatBoost molecular,100,0.0,853,0.09102139732828939,True,False,False
+3,CatBoost molecular,100,10.0,322,0.2660855797206282,True,False,False
+3,CatBoost molecular,100,20.0,227,0.36148479427549196,True,False,False
+3,CatBoost molecular,100,30.0,150,0.4934887030777442,True,False,False
+3,CatBoost molecular,100,40.0,115,0.5918069417548041,True,False,False
+3,CatBoost molecular,100,50.0,60,0.6060207336523127,False,False,False
+3,CatBoost molecular,100,60.0,48,0.8061369000786782,False,True,False
+3,CatBoost molecular,100,70.0,30,0.9555555555555556,False,True,False
+3,CatBoost molecular,100,80.0,0,,False,False,False
+3,CatBoost molecular,100,90.0,0,,False,False,False
+3,CatBoost molecular,100,100.0,0,,False,False,False
+3,GNN,30,0.0,808,0.09349569442439987,True,False,False
+3,GNN,30,10.0,315,0.2718103266842831,True,False,False
+3,GNN,30,20.0,158,0.37622916137767626,True,False,False
+3,GNN,30,30.0,106,0.48717948717948717,True,False,False
+3,GNN,30,40.0,86,0.5832928802588997,True,False,False
+3,GNN,30,50.0,63,0.6111111111111112,True,False,False
+3,GNN,30,60.0,46,0.44,True,False,False
+3,GNN,30,70.0,31,0.6666666666666666,True,False,False
+3,GNN,30,80.0,7,1.0,False,True,False
+3,GNN,30,90.0,0,,False,False,False
+3,GNN,30,100.0,0,,False,False,False
+3,GNN,50,0.0,808,0.09349569442439987,True,False,False
+3,GNN,50,10.0,315,0.2718103266842831,True,False,False
+3,GNN,50,20.0,158,0.37622916137767626,True,False,False
+3,GNN,50,30.0,106,0.48717948717948717,True,False,False
+3,GNN,50,40.0,86,0.5832928802588997,True,False,False
+3,GNN,50,50.0,63,0.6111111111111112,True,False,False
+3,GNN,50,60.0,46,0.44,False,False,False
+3,GNN,50,70.0,31,0.6666666666666666,False,False,False
+3,GNN,50,80.0,7,1.0,False,True,False
+3,GNN,50,90.0,0,,False,False,False
+3,GNN,50,100.0,0,,False,False,False
+3,GNN,100,0.0,808,0.09349569442439987,True,False,False
+3,GNN,100,10.0,315,0.2718103266842831,True,False,False
+3,GNN,100,20.0,158,0.37622916137767626,True,False,False
+3,GNN,100,30.0,106,0.48717948717948717,True,False,False
+3,GNN,100,40.0,86,0.5832928802588997,False,False,False
+3,GNN,100,50.0,63,0.6111111111111112,False,False,False
+3,GNN,100,60.0,46,0.44,False,False,False
+3,GNN,100,70.0,31,0.6666666666666666,False,False,False
+3,GNN,100,80.0,7,1.0,False,True,False
+3,GNN,100,90.0,0,,False,False,False
+3,GNN,100,100.0,0,,False,False,False
+4,CatBoost metadata,30,0.0,879,0.0932375867859739,True,False,False
+4,CatBoost metadata,30,10.0,358,0.2640250825082508,True,False,False
+4,CatBoost metadata,30,20.0,242,0.4220722918699797,True,False,False
+4,CatBoost metadata,30,30.0,211,0.46551326871126647,True,False,False
+4,CatBoost metadata,30,40.0,152,0.5211208427032785,True,False,False
+4,CatBoost metadata,30,50.0,100,0.5100926483376814,True,False,False
+4,CatBoost metadata,30,60.0,65,0.5108867836620593,True,False,False
+4,CatBoost metadata,30,70.0,13,0.7142857142857143,False,False,False
+4,CatBoost metadata,30,80.0,7,0.6666666666666666,False,False,False
+4,CatBoost metadata,30,90.0,2,1.0,False,True,False
+4,CatBoost metadata,30,100.0,0,,False,False,False
+4,CatBoost metadata,50,0.0,879,0.0932375867859739,True,False,False
+4,CatBoost metadata,50,10.0,358,0.2640250825082508,True,False,False
+4,CatBoost metadata,50,20.0,242,0.4220722918699797,True,False,False
+4,CatBoost metadata,50,30.0,211,0.46551326871126647,True,False,False
+4,CatBoost metadata,50,40.0,152,0.5211208427032785,True,False,False
+4,CatBoost metadata,50,50.0,100,0.5100926483376814,True,False,False
+4,CatBoost metadata,50,60.0,65,0.5108867836620593,True,False,False
+4,CatBoost metadata,50,70.0,13,0.7142857142857143,False,False,False
+4,CatBoost metadata,50,80.0,7,0.6666666666666666,False,False,False
+4,CatBoost metadata,50,90.0,2,1.0,False,True,False
+4,CatBoost metadata,50,100.0,0,,False,False,False
+4,CatBoost metadata,100,0.0,879,0.0932375867859739,True,False,False
+4,CatBoost metadata,100,10.0,358,0.2640250825082508,True,False,False
+4,CatBoost metadata,100,20.0,242,0.4220722918699797,True,False,False
+4,CatBoost metadata,100,30.0,211,0.46551326871126647,True,False,False
+4,CatBoost metadata,100,40.0,152,0.5211208427032785,True,False,False
+4,CatBoost metadata,100,50.0,100,0.5100926483376814,True,False,False
+4,CatBoost metadata,100,60.0,65,0.5108867836620593,False,False,False
+4,CatBoost metadata,100,70.0,13,0.7142857142857143,False,False,False
+4,CatBoost metadata,100,80.0,7,0.6666666666666666,False,False,False
+4,CatBoost metadata,100,90.0,2,1.0,False,True,False
+4,CatBoost metadata,100,100.0,0,,False,False,False
+4,CatBoost molecular,30,0.0,847,0.09702284890990667,True,False,False
+4,CatBoost molecular,30,10.0,328,0.3046705163043478,True,False,False
+4,CatBoost molecular,30,20.0,249,0.403399926686217,True,False,False
+4,CatBoost molecular,30,30.0,204,0.4772727272727273,True,False,False
+4,CatBoost molecular,30,40.0,135,0.496234772978959,True,False,False
+4,CatBoost molecular,30,50.0,94,0.5833333333333334,True,False,False
+4,CatBoost molecular,30,60.0,36,0.8,True,True,True
+4,CatBoost molecular,30,70.0,22,0.7777777777777778,False,False,False
+4,CatBoost molecular,30,80.0,5,1.0,False,True,False
+4,CatBoost molecular,30,90.0,0,,False,False,False
+4,CatBoost molecular,30,100.0,0,,False,False,False
+4,CatBoost molecular,50,0.0,847,0.09702284890990667,True,False,False
+4,CatBoost molecular,50,10.0,328,0.3046705163043478,True,False,False
+4,CatBoost molecular,50,20.0,249,0.403399926686217,True,False,False
+4,CatBoost molecular,50,30.0,204,0.4772727272727273,True,False,False
+4,CatBoost molecular,50,40.0,135,0.496234772978959,True,False,False
+4,CatBoost molecular,50,50.0,94,0.5833333333333334,True,False,False
+4,CatBoost molecular,50,60.0,36,0.8,False,True,False
+4,CatBoost molecular,50,70.0,22,0.7777777777777778,False,False,False
+4,CatBoost molecular,50,80.0,5,1.0,False,True,False
+4,CatBoost molecular,50,90.0,0,,False,False,False
+4,CatBoost molecular,50,100.0,0,,False,False,False
+4,CatBoost molecular,100,0.0,847,0.09702284890990667,True,False,False
+4,CatBoost molecular,100,10.0,328,0.3046705163043478,True,False,False
+4,CatBoost molecular,100,20.0,249,0.403399926686217,True,False,False
+4,CatBoost molecular,100,30.0,204,0.4772727272727273,True,False,False
+4,CatBoost molecular,100,40.0,135,0.496234772978959,True,False,False
+4,CatBoost molecular,100,50.0,94,0.5833333333333334,False,False,False
+4,CatBoost molecular,100,60.0,36,0.8,False,True,False
+4,CatBoost molecular,100,70.0,22,0.7777777777777778,False,False,False
+4,CatBoost molecular,100,80.0,5,1.0,False,True,False
+4,CatBoost molecular,100,90.0,0,,False,False,False
+4,CatBoost molecular,100,100.0,0,,False,False,False
+4,GNN,30,0.0,732,0.11123874781674056,True,False,False
+4,GNN,30,10.0,270,0.34175671503550475,True,False,False
+4,GNN,30,20.0,195,0.37264713255159737,True,False,False
+4,GNN,30,30.0,166,0.43834311806914544,True,False,False
+4,GNN,30,40.0,129,0.5517241379310345,True,False,False
+4,GNN,30,50.0,99,0.6388888888888888,True,False,False
+4,GNN,30,60.0,73,0.6666666666666666,True,False,False
+4,GNN,30,70.0,32,0.798888888888889,True,False,False
+4,GNN,30,80.0,13,1.0,False,True,False
+4,GNN,30,90.0,4,1.0,False,True,False
+4,GNN,30,100.0,0,,False,False,False
+4,GNN,50,0.0,732,0.11123874781674056,True,False,False
+4,GNN,50,10.0,270,0.34175671503550475,True,False,False
+4,GNN,50,20.0,195,0.37264713255159737,True,False,False
+4,GNN,50,30.0,166,0.43834311806914544,True,False,False
+4,GNN,50,40.0,129,0.5517241379310345,True,False,False
+4,GNN,50,50.0,99,0.6388888888888888,True,False,False
+4,GNN,50,60.0,73,0.6666666666666666,True,False,False
+4,GNN,50,70.0,32,0.798888888888889,False,False,False
+4,GNN,50,80.0,13,1.0,False,True,False
+4,GNN,50,90.0,4,1.0,False,True,False
+4,GNN,50,100.0,0,,False,False,False
+4,GNN,100,0.0,732,0.11123874781674056,True,False,False
+4,GNN,100,10.0,270,0.34175671503550475,True,False,False
+4,GNN,100,20.0,195,0.37264713255159737,True,False,False
+4,GNN,100,30.0,166,0.43834311806914544,True,False,False
+4,GNN,100,40.0,129,0.5517241379310345,True,False,False
+4,GNN,100,50.0,99,0.6388888888888888,False,False,False
+4,GNN,100,60.0,73,0.6666666666666666,False,False,False
+4,GNN,100,70.0,32,0.798888888888889,False,False,False
+4,GNN,100,80.0,13,1.0,False,True,False
+4,GNN,100,90.0,4,1.0,False,True,False
+4,GNN,100,100.0,0,,False,False,False

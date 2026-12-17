@@ -1,0 +1,25 @@
+evaluation,model,policy,n_selected,n_productive,precision,recall,mae
+1,CatBoost molecular,Predicted yield >=50,108,88,0.8148148148148148,0.6984126984126984,22.206141675121362
+1,CatBoost molecular,Predicted yield >=50 and consensus,0,0,,0.0,
+1,CatBoost molecular,Predicted yield >=50 and Scenario A,0,0,,0.0,
+1,CatBoost metadata,Predicted yield >=50,109,86,0.7889908256880734,0.6825396825396826,23.51047940706122
+1,CatBoost metadata,Predicted yield >=50 and consensus,4,2,0.5,0.015873015873015872,20.621638564199202
+1,CatBoost metadata,Predicted yield >=50 and Scenario A,4,2,0.5,0.015873015873015872,20.621638564199202
+2,CatBoost molecular,Predicted yield >=50,130,119,0.9153846153846154,0.6071428571428571,21.514528574655138
+2,CatBoost molecular,Predicted yield >=50 and consensus,0,0,,0.0,
+2,CatBoost molecular,Predicted yield >=50 and Scenario A,0,0,,0.0,
+2,CatBoost metadata,Predicted yield >=50,114,106,0.9298245614035088,0.5408163265306123,21.623405761655274
+2,CatBoost metadata,Predicted yield >=50 and consensus,0,0,,0.0,
+2,CatBoost metadata,Predicted yield >=50 and Scenario A,0,0,,0.0,
+3,CatBoost molecular,Predicted yield >=50,127,90,0.7086614173228346,0.6206896551724138,25.032185968459217
+3,CatBoost molecular,Predicted yield >=50 and consensus,0,0,,0.0,
+3,CatBoost molecular,Predicted yield >=50 and Scenario A,0,0,,0.0,
+3,CatBoost metadata,Predicted yield >=50,128,93,0.7265625,0.6413793103448275,26.059589640485335
+3,CatBoost metadata,Predicted yield >=50 and consensus,0,0,,0.0,
+3,CatBoost metadata,Predicted yield >=50 and Scenario A,0,0,,0.0,
+4,CatBoost molecular,Predicted yield >=50,86,73,0.8488372093023255,0.6134453781512605,20.492788682618915
+4,CatBoost molecular,Predicted yield >=50 and consensus,0,0,,0.0,
+4,CatBoost molecular,Predicted yield >=50 and Scenario A,0,0,,0.0,
+4,CatBoost metadata,Predicted yield >=50,79,69,0.8734177215189873,0.5798319327731093,21.180747008454603
+4,CatBoost metadata,Predicted yield >=50 and consensus,0,0,,0.0,
+4,CatBoost metadata,Predicted yield >=50 and Scenario A,0,0,,0.0,

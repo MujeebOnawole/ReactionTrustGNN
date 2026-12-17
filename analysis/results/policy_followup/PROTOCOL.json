@@ -1,0 +1,45 @@
+{
+  "scope": "Exploratory extension on previously inspected tests; all fitted predictors remain fixed.",
+  "exclusion": "Remove all distinct candidates with ensemble predicted yield <= threshold. The 5% reference was an exploratory near-zero-yield choice in the initial decision follow-up, not a calibrated optimum, assay noise estimate or prospective safety threshold.",
+  "sweep": "Every distinct score threshold, including complete score ties. Plot removed fraction against productive fraction lost. No optimal test threshold chosen.",
+  "matched_removal": "Compare GNN <=5% with each CatBoost and training catalyst-prior ranking at exactly the same expected removed count. Boundary ties are removed fractionally, giving the random tie-selection expectation.",
+  "conservative_rule": {
+    "minimum_selected": 100,
+    "bootstrap_draws": 5000,
+    "seed": 42,
+    "lower_quantile": 0.05,
+    "target_error_hit5": 0.9,
+    "target_productive_precision": 0.8,
+    "spread_grid": [
+      0.5,
+      1,
+      1.5,
+      2,
+      3,
+      4,
+      5,
+      7.5,
+      10
+    ],
+    "yield_grid": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100
+    ],
+    "selection": "Maximum calibration selected count satisfying minimum and lower-bound target; ties smaller cutoff. No qualifying threshold returns no candidates.",
+    "scope": "Explicitly a new exploratory calibration-only policy, not a distribution-free or simultaneous confidence guarantee. Historical point-target gates remain diagnostic comparators."
+  },
+  "regression": "Absolute error ~ ensemble spread + fixed predicted-yield-bin indicators on every test row predicted above 5%; sensitivity adds continuous yield and reaction class. Cluster covariance finite-sample corrected, t intervals with G-1 df, encoded combination primary; transformation sensitivity.",
+  "methods_sources": [
+    "https://www.statsmodels.org/stable/generated/statsmodels.regression.linear_model.RegressionResults.get_robustcov_results.html",
+    "https://www.statsmodels.org/stable/generated/statsmodels.stats.sandwich_covariance.cov_cluster.html"
+  ]
+}

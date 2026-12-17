@@ -1,0 +1,13 @@
+evaluation,policy,n_selected,true_yield_at_least_50,total_true_yield_at_least_50,precision,recall,mae
+1,Predicted yield >=50,106,85,126,0.8018867924528302,0.6746031746031746,18.03454229245283
+1,Predicted yield >=50 and consensus,0,0,126,,0.0,
+1,Predicted yield >=50 and Scenario A,0,0,126,,0.0,
+2,Predicted yield >=50,137,129,196,0.9416058394160584,0.6581632653061225,17.912839671532847
+2,Predicted yield >=50 and consensus,0,0,196,,0.0,
+2,Predicted yield >=50 and Scenario A,0,0,196,,0.0,
+3,Predicted yield >=50,109,89,145,0.8165137614678899,0.6137931034482759,27.61666647706422
+3,Predicted yield >=50 and consensus,0,0,145,,0.0,
+3,Predicted yield >=50 and Scenario A,0,0,145,,0.0,
+4,Predicted yield >=50,93,76,119,0.8172043010752689,0.6386554621848739,25.057577580645155
+4,Predicted yield >=50 and consensus,1,1,119,1.0,0.008403361344537815,14.59581
+4,Predicted yield >=50 and Scenario A,0,0,119,,0.0,

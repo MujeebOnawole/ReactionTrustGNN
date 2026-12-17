@@ -1,0 +1,53 @@
+{
+  "schema": "reactiontrust-decision-stable-logvariance-v1",
+  "scope": "Exploratory policies developed after earlier test inspection; applied to twenty completed corrected fits on unchanged partitions.",
+  "library": "class + SCREEN_ID + canonical three reactants + product; distinct recorded setups, replicate labels/outputs averaged",
+  "bootstrap_unit": "class + canonical reactants + product, retaining all screen libraries in a sampled transformation",
+  "budgets": [
+    1,
+    3,
+    5,
+    10,
+    20,
+    50
+  ],
+  "primary_budget": 5,
+  "eligibility": "library has at least requested budget candidates; fixed for all policies",
+  "lambda_grid": [
+    0,
+    0.25,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "lambda_selection": "maximize mean productive hits at budget 5 among calibration libraries with >=5 candidates; ties prefer smallest lambda",
+  "productive_thresholds": [
+    0,
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90,
+    100
+  ],
+  "productive_target_precision": 0.8,
+  "productive_minimum_calibration_count": 20,
+  "hard_gates": "spread cutoff recalibrated by unchanged empirical grid separately for each corrected ensemble; 0.70 sign agreement; gate first, yield rank second, no backfill",
+  "heuristic": "training-only catalyst success-rate Beta smoothing with strength 5 and class-specific training prior; unseen catalysts use class prior",
+  "uncertainty": "5000 paired transformation-cluster bootstrap resamples; fixed policies; no retraining/calibration uncertainty",
+  "matched_pairs": "same held-out library, all recorded equivalents/conditions/measurement wavelength and all component identities fixed except ONE Catalyst_1/Catalyst_2/Reagent_1/Reagent_2 identity; complete temp,time,solvent; changed slot present on both sides; encoded changes required",
+  "pair_primary": "absolute recorded-yield difference >=5 pp; descriptive threshold, not an assay-noise estimate",
+  "null": "200 independent member/reaction permutations of present slot contributions, preserving sums/masks/magnitudes; no claim of chemical exchangeability",
+  "attribution_thresholds": [
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9
+  ],
+  "random_seed": 42
+}

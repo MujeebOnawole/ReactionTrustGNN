@@ -1,0 +1,5 @@
+evaluation,test_products_seen_training_pct,test_transformations_seen_training_pct,test_encoded_groups_seen_training
+1,100.0,99.89429175475686,0
+2,99.89384288747345,99.89384288747345,0
+3,100.0,100.0,0
+4,100.0,98.37662337662337,0

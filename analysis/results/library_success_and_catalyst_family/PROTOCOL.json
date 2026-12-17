@@ -1,0 +1,19 @@
+{
+ "seed": 20261115,
+ "bootstrap": 5000,
+ "productive": "recorded yield >=50",
+ "metals": [
+  "Pd",
+  "Pt",
+  "Rh",
+  "Ru",
+  "Ir",
+  "Ni",
+  "Cu",
+  "Zn",
+  "Mn",
+  "Fe",
+  "Co"
+ ],
+ "note": "top-k from published library outcomes; family selection shares use fractional boundary ties and match published library means within 0.01"
+}

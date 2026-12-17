@@ -1,0 +1,39 @@
+{
+  "inputs": {
+    "reactiontrust_stable_results_31191556.zip": "84c2839fdf76325a895c86758c85c83b04947a9695ec57bf5bbd432eab40ba4c",
+    "reactiontrust_results_31164733.zip": "29ff2ec64ad7f5d25ce4cf708dea3579a04a6d6dbf1f1334c6d135b1387fd59f",
+    "reactiontrust_robustness_recovered_31182829.zip": "1a35de4e8f769bfd81628fe8e1dfd39b242bb278b8b36d3740e5fe5729b3b2c3"
+  },
+  "analysis_sha256": "c0cf915357e52110d357ce7ef533161a0d1aa2554de16ac2c719d8bb5130ceba",
+  "accepted_pairs_reproduced": 209,
+  "pair_raw_yields_and_reversal_checks_passed": true,
+  "prior_uses_training_outcomes_only": true,
+  "all_encoded_test_groups_unseen": true,
+  "policies_and_fitted_predictions_unchanged": true,
+  "protocol": {
+    "scope": "Exploratory post-inspection analysis of existing corrected fits; no new training or calibration policies.",
+    "budgets": [
+      1,
+      3,
+      5
+    ],
+    "oracle": "min(budget, number of productive candidates) per eligible held-out library",
+    "enrichment": "pooled selected precision / exact random pooled precision on identical eligible libraries",
+    "recall": "total productive hits / total productive candidates in eligible libraries, including zero-positive libraries in the population",
+    "overlap": "exact hashed library-ID and transformation intersections, with both unique-library and candidate weighting",
+    "direction_prior": "Existing training-only class-smoothed joint catalyst/co-ligand productive success rate; prediction is score(j)-score(i). Ties give no directional prediction; full-set accuracy counts ties as unsuccessful, and non-tied accuracy/coverage are separate.",
+    "calibration": "5000 fixed-selection group-bootstrap intervals and one-sided fifth percentiles; post-selection descriptive diagnostics, no uniform or conformal coverage claim",
+    "precision_recall": "all distinct test candidate setups, tied predictions entered as one threshold block, no per-library budget restriction",
+    "magnitude": "prespecified predicted-yield bins and >5 pp subset; fixed calibrated gate versus low predicted yield at identical selected counts within subset",
+    "bootstrap": "5000 draws, seed 42; encoded combinations for row error, transformations for candidates and pair directions; fitted weights/policies held fixed"
+  },
+  "analysis_sources": {
+    "analyze.py": "c0cf915357e52110d357ce7ef533161a0d1aa2554de16ac2c719d8bb5130ceba",
+    "assets.py": "6abff453f6ed2f5affbd55b20b4fca75c31ef70bcd77849d89a9487502b006cc",
+    "check.py": "fa0247591e1ceecdd5d30fea91f7718c00e2cae26f757ea57d10f92937d7e35d",
+    "documents.py": "f61eef016366938e2b744583f2c25a9940bdb61b44a57ca2403896ae14d3cf67",
+    "finalize.py": "047c12abac06e8687c406e843b68993c18a23aec420c093ee9c4659482ee4407",
+    "__init__.py": "bcace1547c8aa3e7ded8c30af7a50a7be5d4f317b4ef1581fc7262e6ad27110c"
+  },
+  "pair_completeness_sensitivity": "pair_input_completeness.csv"
+}

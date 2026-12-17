@@ -1,0 +1,5 @@
+row_id,source_row_zero_based,test_idx,recorded_catalyst,encoded_smiles,nodes,true_yield,predicted_yield,catalyst_contribution_pp,catalyst_sign_agreement,all_members_positive,graph_tensor_match
+hetero_hydrogenation:139,139,478,10%% Pd/C (dry),[Pd],1,95.0,83.98155,36.621116638183594,0.4,False,True
+hetero_hydrogenation:78,78,468,5% Pd/C,[Pd],1,97.0,83.98155,36.621116638183594,0.4,False,True
+hetero_hydrogenation:2347,2347,688,5% Pt/C,[Pt],1,0.0,0.79734325,-1.5905839204788208,1.0,False,True
+hetero_hydrogenation:132,132,475,PtO2,O=[Pt]=O,3,95.0,44.06858,11.986675262451172,0.4,False,True

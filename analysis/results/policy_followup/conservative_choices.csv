@@ -1,0 +1,25 @@
+evaluation,model,criterion,cutoff,available
+1,GNN,error,2.0,True
+1,GNN,productive,,False
+1,CatBoost molecular,error,,False
+1,CatBoost molecular,productive,,False
+1,CatBoost metadata,error,,False
+1,CatBoost metadata,productive,,False
+2,GNN,error,3.0,True
+2,GNN,productive,,False
+2,CatBoost molecular,error,,False
+2,CatBoost molecular,productive,,False
+2,CatBoost metadata,error,,False
+2,CatBoost metadata,productive,,False
+3,GNN,error,1.0,True
+3,GNN,productive,,False
+3,CatBoost molecular,error,0.5,True
+3,CatBoost molecular,productive,,False
+3,CatBoost metadata,error,,False
+3,CatBoost metadata,productive,,False
+4,GNN,error,3.0,True
+4,GNN,productive,,False
+4,CatBoost molecular,error,,False
+4,CatBoost molecular,productive,,False
+4,CatBoost metadata,error,,False
+4,CatBoost metadata,productive,,False

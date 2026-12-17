@@ -1,0 +1,17 @@
+{
+  "inputs": {
+    "reactiontrust_stable_results_31191556.zip": "84c2839fdf76325a895c86758c85c83b04947a9695ec57bf5bbd432eab40ba4c",
+    "reactiontrust_results_31164733.zip": "29ff2ec64ad7f5d25ce4cf708dea3579a04a6d6dbf1f1334c6d135b1387fd59f",
+    "reactiontrust_robustness_recovered_31182829.zip": "1a35de4e8f769bfd81628fe8e1dfd39b242bb278b8b36d3740e5fe5729b3b2c3"
+  },
+  "zip_crc_passed": true,
+  "transfer_hashes_checked": 262,
+  "source_hashes_checked": 33,
+  "unchanged_datasets": 4,
+  "normally_completed_fits": 20,
+  "inference_array_sets_checked": 16,
+  "all_four_evaluations_complete": true,
+  "calibration_reproduced": true,
+  "no_recovered_members_in_current_results": true,
+  "caveat": "Prior test outcomes have been inspected; this is a numerical correction, not independent confirmatory validation."
+}

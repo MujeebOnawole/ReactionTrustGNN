@@ -1,0 +1,954 @@
+[
+  {
+    "evaluation": 1,
+    "model": "CatBoost molecular",
+    "ucb": 0,
+    "ucb_grid": [
+      [
+        0.9629629629629629,
+        0
+      ],
+      [
+        0.9629629629629629,
+        0.25
+      ],
+      [
+        0.9629629629629629,
+        0.5
+      ],
+      [
+        0.9629629629629629,
+        1.0
+      ],
+      [
+        0.9444444444444444,
+        2.0
+      ]
+    ],
+    "lcb": 2.0,
+    "lcb_grid": [
+      [
+        0.9629629629629629,
+        0
+      ],
+      [
+        0.9629629629629629,
+        0.25
+      ],
+      [
+        0.9629629629629629,
+        0.5
+      ],
+      [
+        0.9629629629629629,
+        1.0
+      ],
+      [
+        1.0,
+        2.0
+      ]
+    ],
+    "productive_threshold": 40,
+    "productive_grid": [
+      {
+        "threshold": 0,
+        "n": 836,
+        "precision": 0.21889952153110048,
+        "eligible": false
+      },
+      {
+        "threshold": 10,
+        "n": 381,
+        "precision": 0.4645669291338583,
+        "eligible": false
+      },
+      {
+        "threshold": 20,
+        "n": 272,
+        "precision": 0.6029411764705882,
+        "eligible": false
+      },
+      {
+        "threshold": 30,
+        "n": 200,
+        "precision": 0.705,
+        "eligible": false
+      },
+      {
+        "threshold": 40,
+        "n": 113,
+        "precision": 0.8584070796460177,
+        "eligible": true
+      },
+      {
+        "threshold": 50,
+        "n": 98,
+        "precision": 0.8877551020408163,
+        "eligible": true
+      },
+      {
+        "threshold": 60,
+        "n": 73,
+        "precision": 0.9452054794520548,
+        "eligible": true
+      },
+      {
+        "threshold": 70,
+        "n": 63,
+        "precision": 0.9523809523809523,
+        "eligible": true
+      },
+      {
+        "threshold": 80,
+        "n": 15,
+        "precision": 0.8666666666666667,
+        "eligible": false
+      },
+      {
+        "threshold": 90,
+        "n": 0,
+        "precision": null,
+        "eligible": false
+      },
+      {
+        "threshold": 100,
+        "n": 0,
+        "precision": null,
+        "eligible": false
+      }
+    ]
+  },
+  {
+    "evaluation": 1,
+    "model": "CatBoost metadata",
+    "ucb": 0,
+    "ucb_grid": [
+      [
+        0.9444444444444444,
+        0
+      ],
+      [
+        0.9444444444444444,
+        0.25
+      ],
+      [
+        0.9444444444444444,
+        0.5
+      ],
+      [
+        0.9444444444444444,
+        1.0
+      ],
+      [
+        0.9259259259259259,
+        2.0
+      ]
+    ],
+    "lcb": 0.5,
+    "lcb_grid": [
+      [
+        0.9444444444444444,
+        0
+      ],
+      [
+        0.9444444444444444,
+        0.25
+      ],
+      [
+        0.9814814814814815,
+        0.5
+      ],
+      [
+        0.9814814814814815,
+        1.0
+      ],
+      [
+        0.9444444444444444,
+        2.0
+      ]
+    ],
+    "productive_threshold": 40,
+    "productive_grid": [
+      {
+        "threshold": 0,
+        "n": 869,
+        "precision": 0.21058688147295743,
+        "eligible": false
+      },
+      {
+        "threshold": 10,
+        "n": 399,
+        "precision": 0.44611528822055135,
+        "eligible": false
+      },
+      {
+        "threshold": 20,
+        "n": 256,
+        "precision": 0.625,
+        "eligible": false
+      },
+      {
+        "threshold": 30,
+        "n": 188,
+        "precision": 0.7393617021276596,
+        "eligible": false
+      },
+      {
+        "threshold": 40,
+        "n": 149,
+        "precision": 0.8053691275167785,
+        "eligible": true
+      },
+      {
+        "threshold": 50,
+        "n": 98,
+        "precision": 0.9081632653061225,
+        "eligible": true
+      },
+      {
+        "threshold": 60,
+        "n": 81,
+        "precision": 0.9506172839506173,
+        "eligible": true
+      },
+      {
+        "threshold": 70,
+        "n": 47,
+        "precision": 0.9361702127659575,
+        "eligible": true
+      },
+      {
+        "threshold": 80,
+        "n": 13,
+        "precision": 0.9230769230769231,
+        "eligible": false
+      },
+      {
+        "threshold": 90,
+        "n": 0,
+        "precision": null,
+        "eligible": false
+      },
+      {
+        "threshold": 100,
+        "n": 0,
+        "precision": null,
+        "eligible": false
+      }
+    ]
+  },
+  {
+    "evaluation": 2,
+    "model": "CatBoost molecular",
+    "ucb": 0,
+    "ucb_grid": [
+      [
+        0.8148148148148148,
+        0
+      ],
+      [
+        0.8148148148148148,
+        0.25
+      ],
+      [
+        0.8148148148148148,
+        0.5
+      ],
+      [
+        0.8148148148148148,
+        1.0
+      ],
+      [
+        0.8148148148148148,
+        2.0
+      ]
+    ],
+    "lcb": 0,
+    "lcb_grid": [
+      [
+        0.8148148148148148,
+        0
+      ],
+      [
+        0.7962962962962963,
+        0.25
+      ],
+      [
+        0.7962962962962963,
+        0.5
+      ],
+      [
+        0.7962962962962963,
+        1.0
+      ],
+      [
+        0.7962962962962963,
+        2.0
+      ]
+    ],
+    "productive_threshold": null,
+    "productive_grid": [
+      {
+        "threshold": 0,
+        "n": 827,
+        "precision": 0.20556227327690446,
+        "eligible": false
+      },
+      {
+        "threshold": 10,
+        "n": 338,
+        "precision": 0.47633136094674555,
+        "eligible": false
+      },
+      {
+        "threshold": 20,
+        "n": 263,
+        "precision": 0.5817490494296578,
+        "eligible": false
+      },
+      {
+        "threshold": 30,
+        "n": 230,
+        "precision": 0.6608695652173913,
+        "eligible": false
+      },
+      {
+        "threshold": 40,
+        "n": 150,
+        "precision": 0.7466666666666667,
+        "eligible": false
+      },
+      {
+        "threshold": 50,
+        "n": 103,
+        "precision": 0.7572815533980582,
+        "eligible": false
+      },
+      {
+        "threshold": 60,
+        "n": 56,
+        "precision": 0.75,
+        "eligible": false
+      },
+      {
+        "threshold": 70,
+        "n": 4,
+        "precision": 1.0,
+        "eligible": false
+      },
+      {
+        "threshold": 80,
+        "n": 0,
+        "precision": null,
+        "eligible": false
+      },
+      {
+        "threshold": 90,
+        "n": 0,
+        "precision": null,
+        "eligible": false
+      },
+      {
+        "threshold": 100,
+        "n": 0,
+        "precision": null,
+        "eligible": false
+      }
+    ]
+  },
+  {
+    "evaluation": 2,
+    "model": "CatBoost metadata",
+    "ucb": 1.0,
+    "ucb_grid": [
+      [
+        0.7592592592592593,
+        0
+      ],
+      [
+        0.7592592592592593,
+        0.25
+      ],
+      [
+        0.7777777777777778,
+        0.5
+      ],
+      [
+        0.8148148148148148,
+        1.0
+      ],
+      [
+        0.8148148148148148,
+        2.0
+      ]
+    ],
+    "lcb": 0.25,
+    "lcb_grid": [
+      [
+        0.7592592592592593,
+        0
+      ],
+      [
+        0.7777777777777778,
+        0.25
+      ],
+      [
+        0.7777777777777778,
+        0.5
+      ],
+      [
+        0.7777777777777778,
+        1.0
+      ],
+      [
+        0.7777777777777778,
+        2.0
+      ]
+    ],
+    "productive_threshold": 60,
+    "productive_grid": [
+      {
+        "threshold": 0,
+        "n": 849,
+        "precision": 0.20023557126030625,
+        "eligible": false
+      },
+      {
+        "threshold": 10,
+        "n": 347,
+        "precision": 0.4668587896253602,
+        "eligible": false
+      },
+      {
+        "threshold": 20,
+        "n": 252,
+        "precision": 0.6150793650793651,
+        "eligible": false
+      },
+      {
+        "threshold": 30,
+        "n": 210,
+        "precision": 0.7095238095238096,
+        "eligible": false
+      },
+      {
+        "threshold": 40,
+        "n": 166,
+        "precision": 0.7530120481927711,
+        "eligible": false
+      },
+      {
+        "threshold": 50,
+        "n": 110,
+        "precision": 0.7818181818181819,
+        "eligible": false
+      },
+      {
+        "threshold": 60,
+        "n": 72,
+        "precision": 0.8194444444444444,
+        "eligible": true
+      },
+      {
+        "threshold": 70,
+        "n": 25,
+        "precision": 0.84,
+        "eligible": true
+      },
+      {
+        "threshold": 80,
+        "n": 0,
+        "precision": null,
+        "eligible": false
+      },
+      {
+        "threshold": 90,
+        "n": 0,
+        "precision": null,
+        "eligible": false
+      },
+      {
+        "threshold": 100,
+        "n": 0,
+        "precision": null,
+        "eligible": false
+      }
+    ]
+  },
+  {
+    "evaluation": 3,
+    "model": "CatBoost molecular",
+    "ucb": 0.5,
+    "ucb_grid": [
+      [
+        0.8909090909090909,
+        0
+      ],
+      [
+        0.9090909090909091,
+        0.25
+      ],
+      [
+        0.9272727272727272,
+        0.5
+      ],
+      [
+        0.9090909090909091,
+        1.0
+      ],
+      [
+        0.9090909090909091,
+        2.0
+      ]
+    ],
+    "lcb": 0.5,
+    "lcb_grid": [
+      [
+        0.8909090909090909,
+        0
+      ],
+      [
+        0.8909090909090909,
+        0.25
+      ],
+      [
+        0.9090909090909091,
+        0.5
+      ],
+      [
+        0.9090909090909091,
+        1.0
+      ],
+      [
+        0.8909090909090909,
+        2.0
+      ]
+    ],
+    "productive_threshold": 60,
+    "productive_grid": [
+      {
+        "threshold": 0,
+        "n": 853,
+        "precision": 0.16647127784290738,
+        "eligible": false
+      },
+      {
+        "threshold": 10,
+        "n": 322,
+        "precision": 0.4192546583850932,
+        "eligible": false
+      },
+      {
+        "threshold": 20,
+        "n": 227,
+        "precision": 0.5418502202643172,
+        "eligible": false
+      },
+      {
+        "threshold": 30,
+        "n": 150,
+        "precision": 0.6733333333333333,
+        "eligible": false
+      },
+      {
+        "threshold": 40,
+        "n": 115,
+        "precision": 0.7478260869565218,
+        "eligible": false
+      },
+      {
+        "threshold": 50,
+        "n": 60,
+        "precision": 0.7833333333333333,
+        "eligible": false
+      },
+      {
+        "threshold": 60,
+        "n": 48,
+        "precision": 0.875,
+        "eligible": true
+      },
+      {
+        "threshold": 70,
+        "n": 30,
+        "precision": 0.9666666666666667,
+        "eligible": true
+      },
+      {
+        "threshold": 80,
+        "n": 0,
+        "precision": null,
+        "eligible": false
+      },
+      {
+        "threshold": 90,
+        "n": 0,
+        "precision": null,
+        "eligible": false
+      },
+      {
+        "threshold": 100,
+        "n": 0,
+        "precision": null,
+        "eligible": false
+      }
+    ]
+  },
+  {
+    "evaluation": 3,
+    "model": "CatBoost metadata",
+    "ucb": 0.5,
+    "ucb_grid": [
+      [
+        0.9454545454545454,
+        0
+      ],
+      [
+        0.9454545454545454,
+        0.25
+      ],
+      [
+        0.9636363636363636,
+        0.5
+      ],
+      [
+        0.9272727272727272,
+        1.0
+      ],
+      [
+        0.9090909090909091,
+        2.0
+      ]
+    ],
+    "lcb": 0.25,
+    "lcb_grid": [
+      [
+        0.9454545454545454,
+        0
+      ],
+      [
+        0.9636363636363636,
+        0.25
+      ],
+      [
+        0.9454545454545454,
+        0.5
+      ],
+      [
+        0.8909090909090909,
+        1.0
+      ],
+      [
+        0.9090909090909091,
+        2.0
+      ]
+    ],
+    "productive_threshold": 50,
+    "productive_grid": [
+      {
+        "threshold": 0,
+        "n": 841,
+        "precision": 0.16884661117717004,
+        "eligible": false
+      },
+      {
+        "threshold": 10,
+        "n": 368,
+        "precision": 0.36684782608695654,
+        "eligible": false
+      },
+      {
+        "threshold": 20,
+        "n": 242,
+        "precision": 0.512396694214876,
+        "eligible": false
+      },
+      {
+        "threshold": 30,
+        "n": 161,
+        "precision": 0.6956521739130435,
+        "eligible": false
+      },
+      {
+        "threshold": 40,
+        "n": 103,
+        "precision": 0.7475728155339806,
+        "eligible": false
+      },
+      {
+        "threshold": 50,
+        "n": 65,
+        "precision": 0.8307692307692308,
+        "eligible": true
+      },
+      {
+        "threshold": 60,
+        "n": 46,
+        "precision": 0.8695652173913043,
+        "eligible": true
+      },
+      {
+        "threshold": 70,
+        "n": 28,
+        "precision": 0.9285714285714286,
+        "eligible": true
+      },
+      {
+        "threshold": 80,
+        "n": 10,
+        "precision": 0.9,
+        "eligible": false
+      },
+      {
+        "threshold": 90,
+        "n": 0,
+        "precision": null,
+        "eligible": false
+      },
+      {
+        "threshold": 100,
+        "n": 0,
+        "precision": null,
+        "eligible": false
+      }
+    ]
+  },
+  {
+    "evaluation": 4,
+    "model": "CatBoost molecular",
+    "ucb": 0.5,
+    "ucb_grid": [
+      [
+        0.875,
+        0
+      ],
+      [
+        0.875,
+        0.25
+      ],
+      [
+        0.8928571428571429,
+        0.5
+      ],
+      [
+        0.8928571428571429,
+        1.0
+      ],
+      [
+        0.875,
+        2.0
+      ]
+    ],
+    "lcb": 2.0,
+    "lcb_grid": [
+      [
+        0.875,
+        0
+      ],
+      [
+        0.875,
+        0.25
+      ],
+      [
+        0.875,
+        0.5
+      ],
+      [
+        0.875,
+        1.0
+      ],
+      [
+        0.8928571428571429,
+        2.0
+      ]
+    ],
+    "productive_threshold": 60,
+    "productive_grid": [
+      {
+        "threshold": 0,
+        "n": 847,
+        "precision": 0.1770956316410862,
+        "eligible": false
+      },
+      {
+        "threshold": 10,
+        "n": 328,
+        "precision": 0.4451219512195122,
+        "eligible": false
+      },
+      {
+        "threshold": 20,
+        "n": 249,
+        "precision": 0.5461847389558233,
+        "eligible": false
+      },
+      {
+        "threshold": 30,
+        "n": 204,
+        "precision": 0.6176470588235294,
+        "eligible": false
+      },
+      {
+        "threshold": 40,
+        "n": 135,
+        "precision": 0.6148148148148148,
+        "eligible": false
+      },
+      {
+        "threshold": 50,
+        "n": 94,
+        "precision": 0.7127659574468085,
+        "eligible": false
+      },
+      {
+        "threshold": 60,
+        "n": 36,
+        "precision": 0.8888888888888888,
+        "eligible": true
+      },
+      {
+        "threshold": 70,
+        "n": 22,
+        "precision": 0.9090909090909091,
+        "eligible": true
+      },
+      {
+        "threshold": 80,
+        "n": 5,
+        "precision": 1.0,
+        "eligible": false
+      },
+      {
+        "threshold": 90,
+        "n": 0,
+        "precision": null,
+        "eligible": false
+      },
+      {
+        "threshold": 100,
+        "n": 0,
+        "precision": null,
+        "eligible": false
+      }
+    ]
+  },
+  {
+    "evaluation": 4,
+    "model": "CatBoost metadata",
+    "ucb": 2.0,
+    "ucb_grid": [
+      [
+        0.7678571428571429,
+        0
+      ],
+      [
+        0.7678571428571429,
+        0.25
+      ],
+      [
+        0.7678571428571429,
+        0.5
+      ],
+      [
+        0.7678571428571429,
+        1.0
+      ],
+      [
+        0.7857142857142857,
+        2.0
+      ]
+    ],
+    "lcb": 0,
+    "lcb_grid": [
+      [
+        0.7678571428571429,
+        0
+      ],
+      [
+        0.75,
+        0.25
+      ],
+      [
+        0.75,
+        0.5
+      ],
+      [
+        0.75,
+        1.0
+      ],
+      [
+        0.75,
+        2.0
+      ]
+    ],
+    "productive_threshold": null,
+    "productive_grid": [
+      {
+        "threshold": 0,
+        "n": 879,
+        "precision": 0.17064846416382254,
+        "eligible": false
+      },
+      {
+        "threshold": 10,
+        "n": 358,
+        "precision": 0.4022346368715084,
+        "eligible": false
+      },
+      {
+        "threshold": 20,
+        "n": 242,
+        "precision": 0.5619834710743802,
+        "eligible": false
+      },
+      {
+        "threshold": 30,
+        "n": 211,
+        "precision": 0.6208530805687204,
+        "eligible": false
+      },
+      {
+        "threshold": 40,
+        "n": 152,
+        "precision": 0.6776315789473685,
+        "eligible": false
+      },
+      {
+        "threshold": 50,
+        "n": 100,
+        "precision": 0.66,
+        "eligible": false
+      },
+      {
+        "threshold": 60,
+        "n": 65,
+        "precision": 0.7230769230769231,
+        "eligible": false
+      },
+      {
+        "threshold": 70,
+        "n": 13,
+        "precision": 0.8461538461538461,
+        "eligible": false
+      },
+      {
+        "threshold": 80,
+        "n": 7,
+        "precision": 0.8571428571428571,
+        "eligible": false
+      },
+      {
+        "threshold": 90,
+        "n": 2,
+        "precision": 1.0,
+        "eligible": false
+      },
+      {
+        "threshold": 100,
+        "n": 0,
+        "precision": null,
+        "eligible": false
+      }
+    ]
+  }
+]

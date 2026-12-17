@@ -1,0 +1,72 @@
+{
+  "protocol": {
+    "schema": "reactiontrust-decision-stable-logvariance-v1",
+    "scope": "Exploratory policies developed after earlier test inspection; applied to twenty completed corrected fits on unchanged partitions.",
+    "library": "class + SCREEN_ID + canonical three reactants + product; distinct recorded setups, replicate labels/outputs averaged",
+    "bootstrap_unit": "class + canonical reactants + product, retaining all screen libraries in a sampled transformation",
+    "budgets": [
+      1,
+      3,
+      5,
+      10,
+      20,
+      50
+    ],
+    "primary_budget": 5,
+    "eligibility": "library has at least requested budget candidates; fixed for all policies",
+    "lambda_grid": [
+      0,
+      0.25,
+      0.5,
+      1.0,
+      2.0
+    ],
+    "lambda_selection": "maximize mean productive hits at budget 5 among calibration libraries with >=5 candidates; ties prefer smallest lambda",
+    "productive_thresholds": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100
+    ],
+    "productive_target_precision": 0.8,
+    "productive_minimum_calibration_count": 20,
+    "hard_gates": "spread cutoff recalibrated by unchanged empirical grid separately for each corrected ensemble; 0.70 sign agreement; gate first, yield rank second, no backfill",
+    "heuristic": "training-only catalyst success-rate Beta smoothing with strength 5 and class-specific training prior; unseen catalysts use class prior",
+    "uncertainty": "5000 paired transformation-cluster bootstrap resamples; fixed policies; no retraining/calibration uncertainty",
+    "matched_pairs": "same held-out library, all recorded equivalents/conditions/measurement wavelength and all component identities fixed except ONE Catalyst_1/Catalyst_2/Reagent_1/Reagent_2 identity; complete temp,time,solvent; changed slot present on both sides; encoded changes required",
+    "pair_primary": "absolute recorded-yield difference >=5 pp; descriptive threshold, not an assay-noise estimate",
+    "null": "200 independent member/reaction permutations of present slot contributions, preserving sums/masks/magnitudes; no claim of chemical exchangeability",
+    "attribution_thresholds": [
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9
+    ],
+    "random_seed": 42
+  },
+  "source_sha256": "5f191ab1a2e5a878a27614c8cfe9d21d532076b0d1b80caf8d51fad7ca1efb7f",
+  "inputs": {
+    "reactiontrust_stable_results_31191556.zip": "84c2839fdf76325a895c86758c85c83b04947a9695ec57bf5bbd432eab40ba4c",
+    "reactiontrust_results_31164733.zip": "29ff2ec64ad7f5d25ce4cf708dea3579a04a6d6dbf1f1334c6d135b1387fd59f",
+    "reactiontrust_robustness_recovered_31182829.zip": "1a35de4e8f769bfd81628fe8e1dfd39b242bb278b8b36d3740e5fe5729b3b2c3"
+  },
+  "checks": [
+    "catalog raw/source hashes",
+    "row/yield identities",
+    "member prediction/additive reconstruction",
+    "candidate alignment across CatBoost controls",
+    "whole encoded groups isolated from training",
+    "fixed library eligibility across policies",
+    "permutations preserve predictions and masks",
+    "pairwise sum of component changes reconstructs predicted change"
+  ],
+  "scope": "Twenty normally completed corrected fits; unchanged grouped data. Policies remain exploratory and no prospective or causal validation is claimed."
+}

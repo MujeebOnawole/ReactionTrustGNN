@@ -1,0 +1,37 @@
+evaluation,model,minimum,available,cutoff,calibration_n,calibration_precision,calibration_lower,calibration_groups,test_n,test_productive,test_precision,test_recall
+1,CatBoost metadata,30,True,50.0,98,0.9081632653061225,0.8,10,105,82,0.780952380952381,0.6776859504132231
+1,CatBoost metadata,50,True,50.0,98,0.9081632653061225,0.8,10,105,82,0.780952380952381,0.6776859504132231
+1,CatBoost metadata,100,False,,0,,,0,0,0,,0.0
+1,CatBoost molecular,30,True,60.0,73,0.9452054794520548,0.8181818181818182,7,81,70,0.8641975308641975,0.5785123966942148
+1,CatBoost molecular,50,True,60.0,73,0.9452054794520548,0.8181818181818182,7,81,70,0.8641975308641975,0.5785123966942148
+1,CatBoost molecular,100,False,,0,,,0,0,0,,0.0
+1,GNN,30,False,,0,,,0,0,0,,0.0
+1,GNN,50,False,,0,,,0,0,0,,0.0
+1,GNN,100,False,,0,,,0,0,0,,0.0
+2,CatBoost metadata,30,False,,0,,,0,0,0,,0.0
+2,CatBoost metadata,50,False,,0,,,0,0,0,,0.0
+2,CatBoost metadata,100,False,,0,,,0,0,0,,0.0
+2,CatBoost molecular,30,False,,0,,,0,0,0,,0.0
+2,CatBoost molecular,50,False,,0,,,0,0,0,,0.0
+2,CatBoost molecular,100,False,,0,,,0,0,0,,0.0
+2,GNN,30,False,,0,,,0,0,0,,0.0
+2,GNN,50,False,,0,,,0,0,0,,0.0
+2,GNN,100,False,,0,,,0,0,0,,0.0
+3,CatBoost metadata,30,False,,0,,,0,0,0,,0.0
+3,CatBoost metadata,50,False,,0,,,0,0,0,,0.0
+3,CatBoost metadata,100,False,,0,,,0,0,0,,0.0
+3,CatBoost molecular,30,True,60.0,48,0.875,0.8061369000786782,8,96,78,0.8125,0.5652173913043478
+3,CatBoost molecular,50,False,,0,,,0,0,0,,0.0
+3,CatBoost molecular,100,False,,0,,,0,0,0,,0.0
+3,GNN,30,False,,0,,,0,0,0,,0.0
+3,GNN,50,False,,0,,,0,0,0,,0.0
+3,GNN,100,False,,0,,,0,0,0,,0.0
+4,CatBoost metadata,30,False,,0,,,0,0,0,,0.0
+4,CatBoost metadata,50,False,,0,,,0,0,0,,0.0
+4,CatBoost metadata,100,False,,0,,,0,0,0,,0.0
+4,CatBoost molecular,30,True,60.0,36,0.8888888888888888,0.8,8,59,53,0.8983050847457628,0.4649122807017544
+4,CatBoost molecular,50,False,,0,,,0,0,0,,0.0
+4,CatBoost molecular,100,False,,0,,,0,0,0,,0.0
+4,GNN,30,False,,0,,,0,0,0,,0.0
+4,GNN,50,False,,0,,,0,0,0,,0.0
+4,GNN,100,False,,0,,,0,0,0,,0.0

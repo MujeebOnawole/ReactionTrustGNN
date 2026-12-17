@@ -1,0 +1,18 @@
+{
+  "inputs": {
+    "reactiontrust_catboost_tuned_results_31199324.zip": "9044e8ff73f33abf935a3fd6afdabc196ef19e033ed2274490a66c9fcd97c0fa",
+    "reactiontrust_stable_results_31191556.zip": "84c2839fdf76325a895c86758c85c83b04947a9695ec57bf5bbd432eab40ba4c",
+    "reactiontrust_results_31164733.zip": "29ff2ec64ad7f5d25ce4cf708dea3579a04a6d6dbf1f1334c6d135b1387fd59f"
+  },
+  "zip_crc_passed": true,
+  "transfer_hashes_checked": 445,
+  "source_identities_checked": 46,
+  "completed_tasks": 8,
+  "tuning_candidates_reconciled": 96,
+  "final_models_hashed": 40,
+  "prediction_sets_checked": 32,
+  "calibrations_replayed": 8,
+  "max_validation_replay_difference": 0.0,
+  "scope": "Four unchanged all-class grouped evaluations. Two information variants. Prespecified 12-configuration search per split and variant, not exhaustive optimization or equal HPO budget across architectures.",
+  "caveat": "Prior test results have been inspected; stronger exploratory controls on unchanged partitions, not independent confirmatory validation. Recorded names/percentage tokens are not measured catalyst characterization."
+}

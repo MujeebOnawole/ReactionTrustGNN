@@ -1,0 +1,49 @@
+evaluation,model,criterion,role,cutoff,n,selected_groups,estimate,lower,low,high,valid_draws
+1,GNN,error,calibration,2.0,433,194,0.9653579676674365,0.9495180167055167,0.9462589863407621,0.9824120603015075,5000
+1,GNN,error,test,2.0,466,205,0.9549356223175965,0.9355553245553246,0.9315059801126486,0.9754604120847321,5000
+1,GNN,productive,calibration,,0,0,,,,,0
+1,GNN,productive,test,,0,0,,,,,0
+1,CatBoost molecular,error,calibration,,0,0,,,,,0
+1,CatBoost molecular,error,test,,0,0,,,,,0
+1,CatBoost molecular,productive,calibration,,0,0,,,,,0
+1,CatBoost molecular,productive,test,,0,0,,,,,0
+1,CatBoost metadata,error,calibration,,0,0,,,,,0
+1,CatBoost metadata,error,test,,0,0,,,,,0
+1,CatBoost metadata,productive,calibration,,0,0,,,,,0
+1,CatBoost metadata,productive,test,,0,0,,,,,0
+2,GNN,error,calibration,3.0,623,235,0.9341894060995185,0.9021074217433416,0.8936160452859652,0.9653338582677166,5000
+2,GNN,error,test,3.0,565,234,0.879646017699115,0.7686038601740554,0.7442907983273784,0.9621850725167194,5000
+2,GNN,productive,calibration,,0,0,,,,,0
+2,GNN,productive,test,,0,0,,,,,0
+2,CatBoost molecular,error,calibration,,0,0,,,,,0
+2,CatBoost molecular,error,test,,0,0,,,,,0
+2,CatBoost molecular,productive,calibration,,0,0,,,,,0
+2,CatBoost molecular,productive,test,,0,0,,,,,0
+2,CatBoost metadata,error,calibration,,0,0,,,,,0
+2,CatBoost metadata,error,test,,0,0,,,,,0
+2,CatBoost metadata,productive,calibration,,0,0,,,,,0
+2,CatBoost metadata,productive,test,,0,0,,,,,0
+3,GNN,error,calibration,1.0,355,163,0.9633802816901409,0.9199899749373434,0.9104429774205893,0.9973407773274795,5000
+3,GNN,error,test,1.0,344,160,0.9738372093023255,0.95760554444278,0.9537564824583563,0.990506329113924,5000
+3,GNN,productive,calibration,,0,0,,,,,0
+3,GNN,productive,test,,0,0,,,,,0
+3,CatBoost molecular,error,calibration,0.5,140,88,0.9642857142857143,0.9333333333333333,0.9272727272727272,1.0,5000
+3,CatBoost molecular,error,test,0.5,141,74,0.9361702127659575,0.8965412111017662,0.8879310344827587,0.9763779527559056,5000
+3,CatBoost molecular,productive,calibration,,0,0,,,,,0
+3,CatBoost molecular,productive,test,,0,0,,,,,0
+3,CatBoost metadata,error,calibration,,0,0,,,,,0
+3,CatBoost metadata,error,test,,0,0,,,,,0
+3,CatBoost metadata,productive,calibration,,0,0,,,,,0
+3,CatBoost metadata,productive,test,,0,0,,,,,0
+4,GNN,error,calibration,3.0,573,247,0.93717277486911,0.9005420136892582,0.8910430928066435,0.9698115105728712,5000
+4,GNN,error,test,3.0,644,255,0.953416149068323,0.9362878435025618,0.9320985034270264,0.9718125531713772,5000
+4,GNN,productive,calibration,,0,0,,,,,0
+4,GNN,productive,test,,0,0,,,,,0
+4,CatBoost molecular,error,calibration,,0,0,,,,,0
+4,CatBoost molecular,error,test,,0,0,,,,,0
+4,CatBoost molecular,productive,calibration,,0,0,,,,,0
+4,CatBoost molecular,productive,test,,0,0,,,,,0
+4,CatBoost metadata,error,calibration,,0,0,,,,,0
+4,CatBoost metadata,error,test,,0,0,,,,,0
+4,CatBoost metadata,productive,calibration,,0,0,,,,,0
+4,CatBoost metadata,productive,test,,0,0,,,,,0

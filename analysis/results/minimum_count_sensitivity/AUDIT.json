@@ -1,0 +1,61 @@
+{
+  "source_sha256": "5f7c18e81b3bb41c9a53221173311d92d031d0ad1fc7a35c4119bb05afa120a6",
+  "protocol": {
+    "scope": "Post hoc sensitivity; no independent validation or replacement operating rule.",
+    "inputs": {
+      "reports/policy_followup_20261101/conservative_grid.csv": "5cd62b8e719da40de52c1773da31dd75c56fc5559d3b4ae249d04b52f4e20f57",
+      "reports/policy_followup_20261101/candidate_predictions.csv": "613bebe17941b86ba3682dd003813328b460186783776706141841c6ccb72b88"
+    },
+    "minimums": [
+      30,
+      50,
+      100
+    ],
+    "fixed_lower_target": 0.8,
+    "fixed_bootstrap_quantile": 0.05,
+    "fixed_yield_grid": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100
+    ],
+    "bootstrap_draws": 5000,
+    "selection": "Greatest calibration selected count satisfying minimum and existing lower bound; ties smaller cutoff. No test labels enter selection.",
+    "test_reporting": "All passing distinct test candidates before library budget truncation; undefined precision for empty sets.",
+    "provenance": "The 100-case minimum and lower-bound policy were introduced after prior test inspection. The 30/50 minima are further post hoc sensitivity checks requested during review. No preferred minimum is chosen using test outcomes."
+  },
+  "fitted_predictions_unchanged": true,
+  "bootstrap_bounds_reused_without_refitting": true,
+  "test_outcomes_used_for_threshold_selection": false,
+  "eligible_cases": [
+    {
+      "minimum": 30,
+      "eligible_cases": 4,
+      "evaluated_cases": 12
+    },
+    {
+      "minimum": 50,
+      "eligible_cases": 2,
+      "evaluated_cases": 12
+    },
+    {
+      "minimum": 100,
+      "eligible_cases": 0,
+      "evaluated_cases": 12
+    }
+  ],
+  "analysis_sources": {
+    "analyze.py": "5f7c18e81b3bb41c9a53221173311d92d031d0ad1fc7a35c4119bb05afa120a6",
+    "check.py": "ac5fa17c9c7b218064b14c102692dd97000dfde75f63644132094f6c73204eb6",
+    "edit.py": "710e2c16dbd5d13c646409e729b4e4b37b43c4803614e8d2a02fcb8a7f511741",
+    "package.py": "e1677a7ea72652d4cfc9485b39458216bdc0a2b8dc54adb46b6cc319858d5d01",
+    "__init__.py": "1f3bde010b5062f1ab2a49848680b1933b6b1bd81b6b1a24159f59bdba3f1541"
+  }
+}

@@ -1,0 +1,9 @@
+evaluation,variant,depth,l2_leaf_reg,learning_rate,tuning_validation_mae,tuning_best_iteration
+1,molecular_inputs,8,10.0,0.1,13.345692630043938,212
+1,recorded_metadata,6,3.0,0.03,12.64652410548773,1202
+2,molecular_inputs,4,3.0,0.1,13.5671613400444,407
+2,recorded_metadata,6,10.0,0.03,13.034247432110835,1016
+3,molecular_inputs,8,3.0,0.1,11.904307073296184,277
+3,recorded_metadata,6,3.0,0.1,11.380885486787726,210
+4,molecular_inputs,8,3.0,0.03,13.590806548831,619
+4,recorded_metadata,4,3.0,0.1,13.119558752238515,203

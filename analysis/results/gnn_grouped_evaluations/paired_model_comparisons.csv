@@ -1,0 +1,3 @@
+comparison,n,groups,delta_mae,low,high,valid_replicates,meaning
+Corrected GNN minus CatBoost molecular_inputs,1010,336,-1.196338532130172,-2.1515079367667957,-0.3332019315924608,5000,First model minus second; negative means lower MAE for first.
+Corrected GNN minus CatBoost recorded_metadata,1010,336,-0.9476306830748809,-1.7828348705539523,-0.24398687295277685,5000,First model minus second; negative means lower MAE for first.
