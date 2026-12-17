@@ -1,0 +1,21 @@
+{
+  "n_repeats": 3,
+  "n_folds": 5,
+  "total_folds": 15,
+  "node_feature_dim": 120,
+  "yield_mae": {
+    "mean": 3.8980835914611816,
+    "std": 0.2816349421670205,
+    "min": 3.391915798187256,
+    "max": 4.501111030578613,
+    "unit": "percentage_points"
+  },
+  "hyperparameters": {
+    "hidden_dim": 128,
+    "num_conv_layers": 3,
+    "dropout": 0.10426311693797155,
+    "learning_rate": 0.0034192652395906406,
+    "weight_decay": 0.00021242747749888156,
+    "batch_size": 32
+  }
+}

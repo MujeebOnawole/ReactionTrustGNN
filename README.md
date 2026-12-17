@@ -64,6 +64,8 @@ How to read these numbers:
 | `models/gnn/` | 20 trained GNN members (four evaluations, five members each) |
 | `results/` | Calibration and test predictions, member outputs and performance tables |
 | `analysis/` | Outputs of the screening, calibration, attribution and baseline analyses (`results/`) and the scripts that produced them (`scripts/`, for inspection) |
+| `output/cv_results/`, `output/final_eval/` | Coupling-only checkpoints, cross-validation summaries and the stress-test predictions |
+| `download_coupling_cache.py` | Fetches the cached coupling-study inputs from the release |
 | `tests/` | Checks of the numerical form of the loss |
 
 ## Installation
@@ -121,9 +123,21 @@ python -m coupling_study.stat_val --n_repeats 3 --n_folds 5
 python -m coupling_study.final_eval --top_k 5
 ```
 
-The paper also reports a coupling-to-hydrogenation stress test that used cached graph inputs from an
-earlier build. Those cached inputs and the coupling-only weights are not included. Rebuilding with the
-commands above may not reproduce those numbers exactly.
+**Coupling-to-hydrogenation stress test.** The test uses cached graph inputs from the original build,
+and rebuilding them with `build_data.py` may not give identical tensors. The cached inputs
+(`train_pool.pt`, `tune_holdout.pt`, `internal_test.pt`, `ood_test.pt`, about 480 MB) are therefore
+released as assets of the GitHub release `coupling-cache-v1`. The 15 cross-validation checkpoints of
+the coupling-only model and their summary tables are in `output/cv_results/`.
+
+```
+python download_coupling_cache.py                 # downloads the four files and checks SHA-256 hashes
+python -m coupling_study.final_eval --top_k 5     # five-model ensemble on the internal and hydrogenation tests
+```
+
+On a CPU this takes about four minutes. The ensemble predictions match `output/final_eval/` to within
+0.0005 yield points. The ensemble MAE on the 5,473 hydrogenation reactions is 27.96 (R² −0.298) and
+2.95 on the 463-reaction internal test (R² 0.828). The paper reports 27.95 for the hydrogenation test,
+taken from a separate replay of the same stored inputs; the two values differ by 0.01.
 
 ## Data and representation limits
 
@@ -135,6 +149,14 @@ verified structure are left unmapped.
 
 
 
+
+## Authors
+
+- Kazeem O. Sulaiman, Department of Chemistry, University of Saskatchewan, Saskatoon, Canada
+  (corresponding author)
+- Abdulmujeeb T. Onawole, Institute for Molecular Bioscience, The University of Queensland, Brisbane,
+  Australia
+- Kazeem Taye, School of Chemical Engineering, University of New South Wales, Sydney, Australia
 
 ## Citation
 

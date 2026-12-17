@@ -1,0 +1,17 @@
+{
+  "cv_pool_size": 3534,
+  "tune_holdout_size": 624,
+  "internal_test_size": 463,
+  "ood_test_size": 5473,
+  "per_class": {
+    "buchwald": 3047,
+    "ullmann": 1574,
+    "hetero_hydrogenation": 2907,
+    "homo_hydrogenation": 2566
+  },
+  "yield_stats": {
+    "mean": 9.276174306734578,
+    "std": 21.913154033960517,
+    "unit": "percent"
+  }
+}

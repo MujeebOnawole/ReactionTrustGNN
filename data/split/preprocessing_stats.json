@@ -1,0 +1,19 @@
+{
+  "scalar_stats": {
+    "temp_mean": 103.12338779019777,
+    "temp_std": 8.698553959265073,
+    "time_mean": 18.039195979899496,
+    "time_std": 0.6847870153412039
+  },
+  "solvent_vocab": [
+    "Dioxane",
+    "Toluene",
+    "t-AmOH",
+    "DMAc",
+    "THF",
+    "DMF",
+    "Toluene/Dioxane 3:1",
+    "DMSO",
+    "Allyl alcohol"
+  ]
+}
