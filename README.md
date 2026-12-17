@@ -136,8 +136,7 @@ python -m coupling_study.final_eval --top_k 5     # five-model ensemble on the i
 
 On a CPU this takes about four minutes. The ensemble predictions match `output/final_eval/` to within
 0.0005 yield points. The ensemble MAE on the 5,473 hydrogenation reactions is 27.96 (R² −0.298) and
-2.95 on the 463-reaction internal test (R² 0.828). The paper reports 27.95 for the hydrogenation test,
-taken from a separate replay of the same stored inputs; the two values differ by 0.01.
+2.95 on the 463-reaction internal test (R² 0.828).
 
 ## Data and representation limits
 
