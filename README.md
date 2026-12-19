@@ -90,6 +90,11 @@ the released GNN weights and compares test predictions with `results/gnn`. It ru
 nothing. In a CPU test with Python 3.11 and PyTorch 2.3.1, all four splits matched exactly and
 predictions differed by less than 0.0001 yield percentage points.
 
+The check needs the versions pinned in `requirements.txt`. A newer RDKit can change canonical SMILES
+and therefore the group identifiers, so the rebuilt splits may differ from `data/splits`; the released
+split files and predictions are the reference. The graph catalog in `runs/verify` is cached against
+the input files, not the library versions, so delete `runs/verify` when changing environment.
+
 ## Retrain the models
 
 **GNN.** Training 20 members is practical on a GPU.
